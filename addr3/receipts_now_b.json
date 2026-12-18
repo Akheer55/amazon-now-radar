@@ -1,21 +1,4 @@
 {
- "ts": 1797589485,
- "receipts": [
-  {
-   "ts": 1797589111,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 2457
-  },
-  {
-   "ts": 1797589111,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 26207
-  }
- ]
+ "ts": 1797590910,
+ "receipts": []
 }
