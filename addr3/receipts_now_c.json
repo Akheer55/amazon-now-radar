@@ -1,53 +1,37 @@
 {
- "ts": 1797609097,
+ "ts": 1797610866,
  "receipts": [
   {
-   "ts": 1797608554,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Mafaza Texas Marinated Wing 700g\n💰 84 جنيه بدل 128.5\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HGN3G1H7",
-   "photo": true,
-   "message_id": 2672
-  },
-  {
-   "ts": 1797608555,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Mafaza Texas Marinated Wing 700g\n💰 84 جنيه بدل 128.5\n🏷 القسم: الإلكترونيات والموبايلات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HGN3G1H7",
-   "photo": true,
-   "message_id": 26459
-  },
-  {
-   "ts": 1797608717,
+   "ts": 1797610482,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2677
+   "message_id": 2692
   },
   {
-   "ts": 1797608718,
+   "ts": 1797610483,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26465
+   "message_id": 26483
   },
   {
-   "ts": 1797608719,
+   "ts": 1797610483,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 2678
+   "message_id": 2693
   },
   {
-   "ts": 1797608719,
+   "ts": 1797610484,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26466
+   "message_id": 26484
   }
  ]
 }
