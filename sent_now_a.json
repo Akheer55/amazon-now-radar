@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2119,
+    "items": 2107,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50295560245",
-    "stats_written_at": 1797597718,
+    "run_id": "50300356073",
+    "stats_written_at": 1797599508,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0FWCVVMFH": {
     "price": 32.5,
@@ -514,19 +515,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797599314
+    "ts": 1797599298
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797599314
+    "ts": 1797599298
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797599314
+    "ts": 1797599298
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797599314
+    "ts": 1797599298
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -578,34 +579,50 @@
   },
   "ASIN_B0FKN8Z6ZQ": {
     "price": 28.2,
-    "ts": 1797599124
+    "ts": 1797597917
   },
   "PROD_B0FKN8Z6ZQ": {
     "price": 28.2,
-    "ts": 1797599124
+    "ts": 1797597917
   },
   "IMG_41bod31xTzL": {
     "price": 28.2,
-    "ts": 1797599124
+    "ts": 1797597917
   },
   "TITLE_norica ground cumin powder": {
     "price": 28.2,
-    "ts": 1797599124
+    "ts": 1797597917
   },
   "ASIN_B08WJKLXG7": {
     "price": 40,
-    "ts": 1797599125
+    "ts": 1797597918
   },
   "PROD_B08WJKLXG7": {
     "price": 40,
-    "ts": 1797599125
+    "ts": 1797597918
   },
   "IMG_31+Ce2oALxL": {
     "price": 40,
-    "ts": 1797599125
+    "ts": 1797597918
   },
   "TITLE_cooks custard": {
     "price": 40,
-    "ts": 1797599125
+    "ts": 1797597918
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "TITLE_illuva skin and eyebrow peel": {
+    "price": 46.7,
+    "ts": 1797598018
   }
 }
