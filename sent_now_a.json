@@ -588,5 +588,53 @@
   "TITLE_fresh roots tomatoes": {
     "price": 32.5,
     "ts": 1797588202
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797588274
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797588274
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1797588274
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 79.99,
+    "ts": 1797588274
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797588332
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797588332
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1797588332
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1797588332
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797588334
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797588334
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1797588334
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1797588334
   }
 }
