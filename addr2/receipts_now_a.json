@@ -1,21 +1,37 @@
 {
- "ts": 1797617482,
+ "ts": 1797619336,
  "receipts": [
   {
-   "ts": 1797617280,
+   "ts": 1797618939,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 36.25 جنيه بدل 74.75\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 2768
+  },
+  {
+   "ts": 1797618940,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 52% في أمازون ناو\n📦 Agrovate Chinese Garlic\n💰 36.25 جنيه بدل 74.75\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCVVMFH",
+   "photo": true,
+   "message_id": 26575
+  },
+  {
+   "ts": 1797619126,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2752
+   "message_id": 2771
   },
   {
-   "ts": 1797617281,
+   "ts": 1797619126,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": false,
-   "message_id": 26555
+   "photo": true,
+   "message_id": 26578
   }
  ]
 }
