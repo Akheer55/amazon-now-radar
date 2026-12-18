@@ -1,5 +1,4 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
@@ -351,19 +350,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797606933
+    "ts": 1797608718
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797606933
+    "ts": 1797608718
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797606933
+    "ts": 1797608718
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797606933
+    "ts": 1797608718
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -588,21 +587,5 @@
   "TITLE_yopolis greek yoghurt": {
     "price": 22,
     "ts": 1797608326
-  },
-  "ASIN_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797608585
-  },
-  "PROD_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797608585
-  },
-  "IMG_510JuG4T8HL": {
-    "price": 62,
-    "ts": 1797608585
-  },
-  "TITLE_tuc original salt biscuit 30": {
-    "price": 62,
-    "ts": 1797608585
   }
 }
