@@ -636,5 +636,21 @@
   "TITLE_fresh pick iceberg lettuce": {
     "price": 15,
     "ts": 1797636497
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797636716
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797636716
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797636716
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797636716
   }
 }
