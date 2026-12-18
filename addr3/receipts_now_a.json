@@ -1,21 +1,21 @@
 {
- "ts": 1797593116,
+ "ts": 1797594571,
  "receipts": [
   {
-   "ts": 1797592899,
+   "ts": 1797594358,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2526
+   "message_id": 2538
   },
   {
-   "ts": 1797592900,
+   "ts": 1797594358,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26282
+   "message_id": 26298
   }
  ]
 }

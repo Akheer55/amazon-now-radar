@@ -3,30 +3,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2172,
+    "items": 2173,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50282436302",
-    "stats_written_at": 1797593116,
+    "run_id": "50287233359",
+    "stats_written_at": 1797594571,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0BVBQN7WN": {
-    "price": 15.75,
-    "ts": 1796987863
-  },
-  "PROD_B0BVBQN7WN": {
-    "price": 15.75,
-    "ts": 1796987863
-  },
-  "IMG_51kf3JsjO1L": {
-    "price": 15.75,
-    "ts": 1796987863
-  },
-  "TITLE_knorr hawawshi mix": {
-    "price": 15.75,
-    "ts": 1796987863
   },
   "ASIN_B08WJKLXG7": {
     "price": 40,
@@ -414,19 +398,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592900
+    "ts": 1797594358
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592900
+    "ts": 1797594358
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797592900
+    "ts": 1797594358
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797592900
+    "ts": 1797594358
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
