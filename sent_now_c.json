@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2578,
-    "sent": 4,
+    "items": 2539,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50327125194",
-    "stats_written_at": 1797608607,
+    "run_id": "50332833256",
+    "stats_written_at": 1797610463,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0HH934FF1": {
     "price": 23.1,
@@ -622,35 +623,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797610050
+    "ts": 1797610074
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797610050
+    "ts": 1797610074
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797610050
+    "ts": 1797610074
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797610050
+    "ts": 1797610074
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797610051
+    "ts": 1797610084
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797610051
+    "ts": 1797610084
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797610051
+    "ts": 1797610084
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797610051
+    "ts": 1797610084
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -766,18 +767,18 @@
   },
   "ASIN_B0FWC9M58T": {
     "price": 171,
-    "ts": 1797608389
+    "ts": 1797609021
   },
   "PROD_B0FWC9M58T": {
     "price": 171,
-    "ts": 1797608389
+    "ts": 1797609021
   },
   "IMG_51ASIJr++jL": {
     "price": 171,
-    "ts": 1797608389
+    "ts": 1797609021
   },
   "TITLE_mafaza whole chicken": {
     "price": 171,
-    "ts": 1797608389
+    "ts": 1797609021
   }
 }
