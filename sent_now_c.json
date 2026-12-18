@@ -700,5 +700,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1797590067
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797590109
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797590109
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797590109
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797590109
   }
 }
