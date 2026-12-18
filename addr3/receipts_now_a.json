@@ -1,21 +1,37 @@
 {
- "ts": 1797607150,
+ "ts": 1797608933,
  "receipts": [
   {
-   "ts": 1797606933,
+   "ts": 1797608326,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Yopolis Greek Yoghurt\n💰 22 جنيه بدل 44\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWKHY1RD",
+   "photo": true,
+   "message_id": 2668
+  },
+  {
+   "ts": 1797608326,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Yopolis Greek Yoghurt\n💰 22 جنيه بدل 44\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWKHY1RD",
+   "photo": true,
+   "message_id": 26455
+  },
+  {
+   "ts": 1797608717,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2652
+   "message_id": 2676
   },
   {
-   "ts": 1797606933,
+   "ts": 1797608718,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26437
+   "message_id": 26464
   }
  ]
 }
