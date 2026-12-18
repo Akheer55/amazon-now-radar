@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -571,5 +572,21 @@
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
     "ts": 1797589276
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797603765
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797603765
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797603765
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797603765
   }
 }
