@@ -3,78 +3,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2473,
-    "sent": 23,
+    "items": 2554,
+    "sent": 9,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50118476936",
-    "stats_written_at": 1797530604,
+    "run_id": "50272748811",
+    "stats_written_at": 1797589433,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1796932069
-  },
-  "PROD_B08WJJNGWH": {
-    "price": 92.57,
-    "ts": 1796932069
-  },
-  "IMG_31crP8RQYrL": {
-    "price": 92.57,
-    "ts": 1796932069
-  },
-  "TITLE_johnson s baby bath sleep ti": {
-    "price": 92.57,
-    "ts": 1796932069
-  },
-  "ASIN_B0HMNR1HNS": {
-    "price": 30.25,
-    "ts": 1796939046
-  },
-  "PROD_B0HMNR1HNS": {
-    "price": 30.25,
-    "ts": 1796939046
-  },
-  "IMG_31eJSoiBdcL": {
-    "price": 30.25,
-    "ts": 1796939046
-  },
-  "TITLE_valley greens yellow bell pe": {
-    "price": 30.25,
-    "ts": 1796939046
-  },
-  "ASIN_B0CP2LJBY1": {
-    "price": 103.95,
-    "ts": 1796969874
-  },
-  "PROD_B0CP2LJBY1": {
-    "price": 103.95,
-    "ts": 1796969874
-  },
-  "IMG_318udDxte+L": {
-    "price": 103.95,
-    "ts": 1796969874
-  },
-  "TITLE_bubbles disposable nursing p": {
-    "price": 103.95,
-    "ts": 1796969874
-  },
-  "ASIN_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1796977029
-  },
-  "PROD_B08WJMNDNB": {
-    "price": 212.86,
-    "ts": 1796977029
-  },
-  "IMG_41-I+GcnzNL": {
-    "price": 212.86,
-    "ts": 1796977029
-  },
-  "TITLE_hero baby follow on formula ": {
-    "price": 212.86,
-    "ts": 1796977029
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
@@ -350,19 +286,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797530218
+    "ts": 1797589050
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797530218
+    "ts": 1797589050
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797530218
+    "ts": 1797589050
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797530218
+    "ts": 1797589050
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -571,5 +507,133 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1797530469
+  },
+  "ASIN_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1797588711
+  },
+  "PROD_B09GLLGL7B": {
+    "price": 78.75,
+    "ts": 1797588711
+  },
+  "IMG_21QMH8tkxOL": {
+    "price": 78.75,
+    "ts": 1797588711
+  },
+  "TITLE_fresh roots mushrooms": {
+    "price": 78.75,
+    "ts": 1797588711
+  },
+  "ASIN_B09GLK96SQ": {
+    "price": 28.75,
+    "ts": 1797588712
+  },
+  "PROD_B09GLK96SQ": {
+    "price": 28.75,
+    "ts": 1797588712
+  },
+  "IMG_31AaWQhmEmL": {
+    "price": 28.75,
+    "ts": 1797588712
+  },
+  "TITLE_fresh roots lemons": {
+    "price": 28.75,
+    "ts": 1797588712
+  },
+  "ASIN_B07F3QHP22": {
+    "price": 99.75,
+    "ts": 1797588714
+  },
+  "PROD_B07F3QHP22": {
+    "price": 99.75,
+    "ts": 1797588714
+  },
+  "IMG_31U1+VRn4WL": {
+    "price": 99.75,
+    "ts": 1797588714
+  },
+  "TITLE_johnson s baby bedtime oil f": {
+    "price": 99.75,
+    "ts": 1797588714
+  },
+  "ASIN_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1797589046
+  },
+  "PROD_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1797589046
+  },
+  "IMG_31CEuK6Hp8L": {
+    "price": 17.25,
+    "ts": 1797589046
+  },
+  "TITLE_agrovate fresh beetroot": {
+    "price": 17.25,
+    "ts": 1797589046
+  },
+  "ASIN_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797589047
+  },
+  "PROD_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797589047
+  },
+  "IMG_21H+4dcqyyL": {
+    "price": 32.5,
+    "ts": 1797589047
+  },
+  "TITLE_fresh roots tomatoes": {
+    "price": 32.5,
+    "ts": 1797589047
+  },
+  "ASIN_B0FWCSS4VT": {
+    "price": 24.75,
+    "ts": 1797589048
+  },
+  "PROD_B0FWCSS4VT": {
+    "price": 24.75,
+    "ts": 1797589048
+  },
+  "IMG_21f0nEGv0jL": {
+    "price": 24.75,
+    "ts": 1797589048
+  },
+  "TITLE_agrovate iceberg lettuce": {
+    "price": 24.75,
+    "ts": 1797589048
+  },
+  "ASIN_B0FWCV5Z2G": {
+    "price": 17.75,
+    "ts": 1797589051
+  },
+  "PROD_B0FWCV5Z2G": {
+    "price": 17.75,
+    "ts": 1797589051
+  },
+  "IMG_21BBecwrWfL": {
+    "price": 17.75,
+    "ts": 1797589051
+  },
+  "TITLE_agrovate red hot peppers": {
+    "price": 17.75,
+    "ts": 1797589051
+  },
+  "ASIN_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1797589276
+  },
+  "PROD_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1797589276
+  },
+  "IMG_41-I+GcnzNL": {
+    "price": 212.86,
+    "ts": 1797589276
+  },
+  "TITLE_hero baby follow on formula ": {
+    "price": 212.86,
+    "ts": 1797589276
   }
 }
