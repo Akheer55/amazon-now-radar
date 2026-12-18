@@ -13,38 +13,6 @@
     "stats_source": "bot",
     "area": "ALEXANDRIA"
   },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "ASIN_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "PROD_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "IMG_41aLip22HVL": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "TITLE_كرياتين بدون نكهة 150 جم قد ": {
-    "price": 294,
-    "ts": 1796944245
-  },
   "ASIN_B007BFB27W": {
     "price": 47.24,
     "ts": 1797034367
@@ -364,5 +332,21 @@
   "TITLE_feba balsam plus sensitive d": {
     "price": 47.25,
     "ts": 1797531302
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797588407
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797588407
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1797588407
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1797588407
   }
 }
