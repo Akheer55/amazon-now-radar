@@ -399,19 +399,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797596124
+    "ts": 1797596938
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797596124
+    "ts": 1797596938
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797596124
+    "ts": 1797596938
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797596124
+    "ts": 1797596938
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -636,5 +636,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1797596674
+  },
+  "ASIN_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797596852
+  },
+  "PROD_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797596852
+  },
+  "IMG_314hYSi+T4L": {
+    "price": 186.99,
+    "ts": 1797596852
+  },
+  "TITLE_tresemmé botanix conditioner": {
+    "price": 186.99,
+    "ts": 1797596852
   }
 }
