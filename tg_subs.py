@@ -22,7 +22,6 @@ Modes
 Bots
   now        Amazon Now radar   NOW_TELEGRAM_TOKEN        NOW_CHAT_ID
   carrefour  Carrefour radar    CARREFOUR_TELEGRAM_TOKEN  CARREFOUR_CHAT_ID
-  jumia      Jumia radar        JUMIA_TELEGRAM_TOKEN      JUMIA_CHAT_ID
 
 Nothing here ever prints a full chat id: ids are masked before printing and
 each one is sent to the log as ::add-mask:: so GitHub hides it anyway.
@@ -37,7 +36,7 @@ import time
 import requests
 
 GITHUB_API = "https://api.github.com"
-SUBS_REPO = (os.environ.get("SUBS_REPO") or "Dekenish11/radar-subscribers").strip()
+SUBS_REPO = (os.environ.get("SUBS_REPO") or "Akheer55/radar-subscribers").strip()
 SUBS_PATH = (os.environ.get("SUBS_PATH") or "subscribers.json").strip()
 STORE_FILE = (os.environ.get("SUBS_STORE_FILE") or "").strip()  # local tests only
 
@@ -51,11 +50,6 @@ BOTS = {
         "token_env": "CARREFOUR_TELEGRAM_TOKEN",
         "chat_env": "CARREFOUR_CHAT_ID",
         "title": "كارفور",
-    },
-    "jumia": {
-        "token_env": "JUMIA_TELEGRAM_TOKEN",
-        "chat_env": "JUMIA_CHAT_ID",
-        "title": "جوميا",
     },
 }
 
