@@ -363,7 +363,16 @@ def poll(bot):
             bot_bucket(st, bot)["offset"] = _off
             return True
 
-        store = update_store(save_offset)
+        # The offset is bookkeeping, not the round: a store that cannot be
+        # written (a missing private repo, a token without access) must not
+        # take the whole round down with it. Stop polling and let the next
+        # round read these updates again; handle_target dedupes by chat id.
+        try:
+            store = update_store(save_offset)
+        except Exception as e:
+            warn(f"{bot}: could not save the read offset ({type(e).__name__}: {e}); "
+                 f"stopping the poll, these updates are read again next round")
+            break
         if len(updates) < 100:
             break
 
@@ -406,7 +415,12 @@ def healthcheck(bot):
             b["targets"] = alive
             return True
 
-        saved = update_store(drop_dead_targets)
+        try:
+            saved = update_store(drop_dead_targets)
+        except Exception as e:
+            warn(f"{bot}: could not drop dead targets ({type(e).__name__}: {e}); "
+                 f"leaving the store untouched")
+            saved = store
         bucket["targets"] = bot_bucket(saved, bot)["targets"]
         for t in dead_targets:
             print(f"{bot}: dropped unreachable group/channel {mask(t.get('id'))}")
