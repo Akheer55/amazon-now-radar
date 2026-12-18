@@ -3,30 +3,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2564,
+    "items": 2566,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50334186116",
-    "stats_written_at": 1797610866,
+    "run_id": "50339988789",
+    "stats_written_at": 1797612670,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "PROD_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "IMG_31g3y28vZPL": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1797005335
   },
   "ASIN_B0BH53YFC9": {
     "price": 358.83,
@@ -206,19 +190,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797610483
+    "ts": 1797612289
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797610483
+    "ts": 1797612289
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797610483
+    "ts": 1797612289
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797610483
+    "ts": 1797612289
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -526,19 +510,19 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797610484
+    "ts": 1797612291
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797610484
+    "ts": 1797612291
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797610484
+    "ts": 1797612291
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797610484
+    "ts": 1797612291
   },
   "ASIN_B08WJMNDNB": {
     "price": 212.86,
