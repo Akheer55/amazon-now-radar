@@ -1,21 +1,4 @@
 {
- "ts": 1797599921,
- "receipts": [
-  {
-   "ts": 1797599541,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 corona Chocolate Extra Milk Med. 26gm\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMVKBV",
-   "photo": true,
-   "message_id": 2586
-  },
-  {
-   "ts": 1797599542,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 corona Chocolate Extra Milk Med. 26gm\n💰 18.71 جنيه بدل 29\n🏷 القسم: السناكس والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMVKBV",
-   "photo": true,
-   "message_id": 26355
-  }
- ]
+ "ts": 1797601677,
+ "receipts": []
 }
