@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2538,
-    "sent": 2,
+    "items": 2608,
+    "sent": 10,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50281268080",
-    "stats_written_at": 1797592422,
+    "run_id": "50276500092",
+    "stats_written_at": 1797590710,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
@@ -719,98 +718,98 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592045
+    "ts": 1797592735
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592045
+    "ts": 1797592735
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797592045
+    "ts": 1797592735
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797592045
+    "ts": 1797592735
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797592047
+    "ts": 1797592736
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797592047
+    "ts": 1797592736
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797592047
+    "ts": 1797592736
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797592047
+    "ts": 1797592736
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
-    "ts": 1797591057
+    "ts": 1797590504
   },
   "PROD_B08LM9Y1PX": {
     "price": 79.99,
-    "ts": 1797591057
+    "ts": 1797590504
   },
   "IMG_51t-EZRoJ8L": {
     "price": 79.99,
-    "ts": 1797591057
+    "ts": 1797590504
   },
   "TITLE_cadbury dairy milk oreo choc": {
     "price": 79.99,
-    "ts": 1797591057
+    "ts": 1797590504
   },
   "ASIN_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797591058
+    "ts": 1797590505
   },
   "PROD_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797591058
+    "ts": 1797590505
   },
   "IMG_416I6VFEoQL": {
     "price": 54.99,
-    "ts": 1797591058
+    "ts": 1797590505
   },
   "TITLE_cadbury chocolate bar": {
     "price": 54.99,
-    "ts": 1797591058
+    "ts": 1797590505
   },
   "ASIN_B0F4MYXBBW": {
     "price": 99.99,
-    "ts": 1797591060
+    "ts": 1797590507
   },
   "PROD_B0F4MYXBBW": {
     "price": 99.99,
-    "ts": 1797591060
+    "ts": 1797590507
   },
   "IMG_51JWMJ6zZmL": {
     "price": 99.99,
-    "ts": 1797591060
+    "ts": 1797590507
   },
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
-    "ts": 1797591060
+    "ts": 1797590507
   },
   "ASIN_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1797591106
+    "ts": 1797590551
   },
   "PROD_B08WJJNGWH": {
     "price": 92.57,
-    "ts": 1797591106
+    "ts": 1797590551
   },
   "IMG_31crP8RQYrL": {
     "price": 92.57,
-    "ts": 1797591106
+    "ts": 1797590551
   },
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
-    "ts": 1797591106
+    "ts": 1797590551
   }
 }
