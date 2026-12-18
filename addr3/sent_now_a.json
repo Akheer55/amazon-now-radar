@@ -7,8 +7,8 @@
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50403084913",
-    "stats_written_at": 1797634102,
+    "run_id": "50407492213",
+    "stats_written_at": 1797635902,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -350,19 +350,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797633890
+    "ts": 1797635689
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797633890
+    "ts": 1797635689
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797633890
+    "ts": 1797635689
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797633890
+    "ts": 1797635689
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
