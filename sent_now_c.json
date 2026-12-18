@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -555,5 +556,37 @@
   "TITLE_mafaza texas marinated wing ": {
     "price": 84,
     "ts": 1797608555
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797632526
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797632526
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797632526
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797632526
+  },
+  "ASIN_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797632527
+  },
+  "PROD_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797632527
+  },
+  "IMG_41ZdeXO0A2L": {
+    "price": 24.21,
+    "ts": 1797632527
+  },
+  "TITLE_xingzhe metal hair band blac": {
+    "price": 24.21,
+    "ts": 1797632527
   }
 }
