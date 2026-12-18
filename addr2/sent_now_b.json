@@ -3,46 +3,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2027,
-    "sent": 0,
-    "max_disc": 53,
+    "items": 2031,
+    "sent": 4,
+    "max_disc": 57,
     "session_healthy": true,
-    "run_id": "50120543990",
-    "stats_written_at": 1797531070,
+    "run_id": "50276500092",
+    "stats_written_at": 1797590484,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B0976Z2D1G": {
-    "price": 345.45,
-    "ts": 1796931121
-  },
-  "PROD_B0976Z2D1G": {
-    "price": 345.45,
-    "ts": 1796931121
-  },
-  "IMG_51F9AUOrXIL": {
-    "price": 345.45,
-    "ts": 1796931121
-  },
-  "TITLE_pampers premium extra care t": {
-    "price": 345.45,
-    "ts": 1796931121
-  },
-  "ASIN_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796958247
-  },
-  "PROD_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796958247
-  },
-  "IMG_41aLip22HVL": {
-    "price": 294,
-    "ts": 1796958247
-  },
-  "TITLE_challenger nutrition creatin": {
-    "price": 294,
-    "ts": 1796958247
   },
   "ASIN_B007BFB27W": {
     "price": 47.24,
@@ -315,5 +283,69 @@
   "TITLE_rich bake lebanese bread": {
     "price": 5,
     "ts": 1797523637
+  },
+  "ASIN_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797589936
+  },
+  "PROD_B0G1ZGGVNW": {
+    "price": 82.5,
+    "ts": 1797589936
+  },
+  "IMG_31euPQrgKcL": {
+    "price": 82.5,
+    "ts": 1797589936
+  },
+  "TITLE_pico black seed honey": {
+    "price": 82.5,
+    "ts": 1797589936
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797590106
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797590106
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 120.75,
+    "ts": 1797590106
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 120.75,
+    "ts": 1797590106
+  },
+  "ASIN_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797590107
+  },
+  "PROD_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797590107
+  },
+  "IMG_41P2YKy1IHL": {
+    "price": 89.99,
+    "ts": 1797590107
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 89.99,
+    "ts": 1797590107
+  },
+  "ASIN_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797590109
+  },
+  "PROD_B08LM9Y1PX": {
+    "price": 79.99,
+    "ts": 1797590109
+  },
+  "IMG_51t-EZRoJ8L": {
+    "price": 79.99,
+    "ts": 1797590109
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 79.99,
+    "ts": 1797590109
   }
 }
