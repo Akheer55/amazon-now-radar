@@ -656,5 +656,21 @@
   "TITLE_illuva skin and eyebrow peel": {
     "price": 46.7,
     "ts": 1797590885
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797591007
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797591007
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 120.75,
+    "ts": 1797591007
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 120.75,
+    "ts": 1797591007
   }
 }
