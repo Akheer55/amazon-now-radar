@@ -1,53 +1,21 @@
 {
- "ts": 1797599523,
+ "ts": 1797601309,
  "receipts": [
   {
-   "ts": 1797599123,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Norica Ground Cumin Powder\n💰 28.2 جنيه بدل 60\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN8Z6ZQ",
-   "photo": true,
-   "message_id": 2577
-  },
-  {
-   "ts": 1797599124,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 53% في أمازون ناو\n📦 Norica Ground Cumin Powder\n💰 28.2 جنيه بدل 60\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FKN8Z6ZQ",
-   "photo": true,
-   "message_id": 26346
-  },
-  {
-   "ts": 1797599124,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
-   "photo": true,
-   "message_id": 2578
-  },
-  {
-   "ts": 1797599125,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Cooks Custard\n💰 40 جنيه بدل 69\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJKLXG7",
-   "photo": true,
-   "message_id": 26347
-  },
-  {
-   "ts": 1797599314,
+   "ts": 1797601102,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2584
+   "message_id": 2608
   },
   {
-   "ts": 1797599314,
+   "ts": 1797601102,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26353
+   "message_id": 26381
   }
  ]
 }
