@@ -4,11 +4,11 @@
     "cats_done": 17,
     "cats_total": 17,
     "items": 2173,
-    "sent": 1,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50287233359",
-    "stats_written_at": 1797594571,
+    "run_id": "50291880093",
+    "stats_written_at": 1797596339,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -398,19 +398,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797594358
+    "ts": 1797596124
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797594358
+    "ts": 1797596124
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797594358
+    "ts": 1797596124
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797594358
+    "ts": 1797596124
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -571,5 +571,21 @@
   "TITLE_knorr shish tawook mix pack ": {
     "price": 12.53,
     "ts": 1797589122
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797596039
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797596039
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1797596039
+  },
+  "TITLE_illuva skin and eyebrow peel": {
+    "price": 46.7,
+    "ts": 1797596039
   }
 }
