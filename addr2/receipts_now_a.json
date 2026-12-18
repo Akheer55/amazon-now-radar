@@ -1,4 +1,133 @@
 {
- "ts": 1797531108,
- "receipts": []
+ "ts": 1797590534,
+ "receipts": [
+  {
+   "ts": 1797589905,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
+   "photo": true,
+   "message_id": 2474
+  },
+  {
+   "ts": 1797589905,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
+   "photo": true,
+   "message_id": 26225
+  },
+  {
+   "ts": 1797589978,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 2477
+  },
+  {
+   "ts": 1797589979,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 26228
+  },
+  {
+   "ts": 1797590038,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 2482
+  },
+  {
+   "ts": 1797590039,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 26233
+  },
+  {
+   "ts": 1797590227,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 TRESemmé Botanix Conditioner Curl Hydration 400ML\n💰 186.99 جنيه بدل 288\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B088MQTLGX",
+   "photo": true,
+   "message_id": 2491
+  },
+  {
+   "ts": 1797590228,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 TRESemmé Botanix Conditioner Curl Hydration 400ML\n💰 186.99 جنيه بدل 288\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B088MQTLGX",
+   "photo": true,
+   "message_id": 26242
+  },
+  {
+   "ts": 1797590314,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 2492
+  },
+  {
+   "ts": 1797590314,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 26244
+  },
+  {
+   "ts": 1797590355,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 2497
+  },
+  {
+   "ts": 1797590355,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 57% في أمازون ناو\n📦 Chupa Chups Milky Lollipops\n💰 120.75 جنيه بدل 282.81\n🏷 القسم: الأطفال والرضع\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B00EOLEXD6",
+   "photo": true,
+   "message_id": 26249
+  },
+  {
+   "ts": 1797590477,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 2498
+  },
+  {
+   "ts": 1797590477,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 26250
+  },
+  {
+   "ts": 1797590493,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 12.53 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
+   "photo": true,
+   "message_id": 2499
+  },
+  {
+   "ts": 1797590493,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 12.53 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
+   "photo": true,
+   "message_id": 26251
+  }
+ ]
 }
