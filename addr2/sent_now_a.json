@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2103,
-    "sent": 1,
+    "items": 2101,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50327125194",
-    "stats_written_at": 1797608527,
+    "run_id": "50332845675",
+    "stats_written_at": 1797610303,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -514,19 +514,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797608319
+    "ts": 1797610098
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797608319
+    "ts": 1797610098
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797608319
+    "ts": 1797610098
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797608319
+    "ts": 1797610098
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -607,5 +607,21 @@
   "TITLE_cooks custard": {
     "price": 40,
     "ts": 1797599125
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797610018
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797610018
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1797610018
+  },
+  "TITLE_illuva skin and eyebrow peel": {
+    "price": 46.7,
+    "ts": 1797610018
   }
 }
