@@ -1,117 +1,21 @@
 {
- "ts": 1797589162,
+ "ts": 1797590926,
  "receipts": [
   {
-   "ts": 1797588550,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
-   "photo": true,
-   "message_id": 2436
-  },
-  {
-   "ts": 1797588550,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: أقوى العروض (Top Deals)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
-   "photo": true,
-   "message_id": 26185
-  },
-  {
-   "ts": 1797588685,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 2438
-  },
-  {
-   "ts": 1797588685,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Corona Dark Chocolate Bar\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZPTPY2",
-   "photo": true,
-   "message_id": 26187
-  },
-  {
-   "ts": 1797588686,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 corona Chocolate Extra Milk Med. 26gm\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMVKBV",
-   "photo": true,
-   "message_id": 2439
-  },
-  {
-   "ts": 1797588686,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 corona Chocolate Extra Milk Med. 26gm\n💰 18.71 جنيه بدل 29\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BHZMVKBV",
-   "photo": true,
-   "message_id": 26188
-  },
-  {
-   "ts": 1797588862,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Bubble Gum Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HH934FF1",
-   "photo": true,
-   "message_id": 2449
-  },
-  {
-   "ts": 1797588862,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Diva Mini Foaming Hand Wash, Bubble Gum Scent, 125 ml\n💰 23.1 جنيه بدل 35.71\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0HH934FF1",
-   "photo": true,
-   "message_id": 26198
-  },
-  {
-   "ts": 1797588863,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lisher Self Cleaning Hair Brush For Women - Easy Clean Massage Comb With Retractable Bristles, One-Pull Clean Anti-Static Hair Styling Tool For All Hair Types\n💰 39.03 جنيه بدل 67.89\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0D5W9MHQ5",
-   "photo": true,
-   "message_id": 2450
-  },
-  {
-   "ts": 1797588864,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lisher Self Cleaning Hair Brush For Women - Easy Clean Massage Comb With Retractable Bristles, One-Pull Clean Anti-Static Hair Styling Tool For All Hair Types\n💰 39.03 جنيه بدل 67.89\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0D5W9MHQ5",
-   "photo": true,
-   "message_id": 26199
-  },
-  {
-   "ts": 1797588947,
+   "ts": 1797590714,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
-   "photo": false,
-   "message_id": 2451
+   "photo": true,
+   "message_id": 2506
   },
   {
-   "ts": 1797588948,
+   "ts": 1797590714,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26200
-  },
-  {
-   "ts": 1797589122,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 12.53 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 2458
-  },
-  {
-   "ts": 1797589122,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 58% في أمازون ناو\n📦 Knorr Shish Tawook Mix (Pack Of 2)\n💰 12.53 جنيه بدل 30\n🏷 القسم: بحث ناو: Knorr\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0BVBVV1SW",
-   "photo": true,
-   "message_id": 26208
+   "message_id": 26258
   }
  ]
 }
