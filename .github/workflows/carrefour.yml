@@ -30,7 +30,10 @@ jobs:
     env:
       GROUP: ${{ matrix.group }}
       CARREFOUR_TELEGRAM_TOKEN: ${{ secrets.CARREFOUR_TELEGRAM_TOKEN }}
-      NOW_CHAT_ID: ${{ secrets.NOW_CHAT_ID }}
+      # The Carrefour chat list (its channel plus his DM), not the Amazon Now
+      # one: export-env turns this into CAREFOUR_CHAT_ID for the scan, and the
+      # offers must reach the Carrefour channel.
+      CARREFOUR_CHAT_ID: ${{ secrets.CARREFOUR_CHAT_ID }}
       SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
       # Loads sitecustomize, which prints one flushed tg-send line per Telegram
       # send. Without it the scan jobs' sends only show up in the buffered
