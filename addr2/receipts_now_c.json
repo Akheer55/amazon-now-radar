@@ -1,0 +1,21 @@
+{
+ "ts": 1797531166,
+ "receipts": [
+  {
+   "ts": 1797530812,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 2118
+  },
+  {
+   "ts": 1797530813,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "photo": true,
+   "message_id": 25791
+  }
+ ]
+}

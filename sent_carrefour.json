@@ -1,0 +1,241 @@
+{
+ "__cursor_g4_القاهرة__": {
+  "idx": 1,
+  "page": 21,
+  "ts": 1797066930.0890052
+ },
+ "__last_stats__": {
+  "ts": 1797531379,
+  "run_id": "50120545929",
+  "scanned": 8615,
+  "deals_30plus": 175,
+  "alerts_sent": 0,
+  "prio_alerts": 0,
+  "top_discount": 57,
+  "groups": 8,
+  "bad_groups": [],
+  "per_area": {
+   "الإسكندرية": 2665,
+   "سموحة": 2506,
+   "برج العرب": 1979,
+   "القاهرة": 2930,
+   "القاهرة الجديدة": 2699,
+   "المعادي": 3039,
+   "الجيزة": 3213,
+   "الساحل الشمالي": 2608
+  },
+  "per_group": {
+   "1": {
+    "pages": 141,
+    "seconds": 803,
+    "scanned": 2665,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "2": {
+    "pages": 120,
+    "seconds": 757,
+    "scanned": 2506,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "3": {
+    "pages": 92,
+    "seconds": 697,
+    "scanned": 1979,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "4": {
+    "pages": 123,
+    "seconds": 819,
+    "scanned": 2930,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "5": {
+    "pages": 116,
+    "seconds": 741,
+    "scanned": 2699,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "6": {
+    "pages": 135,
+    "seconds": 838,
+    "scanned": 3039,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "7": {
+    "pages": 148,
+    "seconds": 841,
+    "scanned": 3213,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   },
+   "8": {
+    "pages": 122,
+    "seconds": 764,
+    "scanned": 2608,
+    "sent": 0,
+    "blocked": false,
+    "nav_failures": 0
+   }
+  },
+  "per_label": {
+   "جبنة": 1792,
+   "الألبان": 221,
+   "لبن": 678,
+   "نسكافيه": 1792,
+   "شوكولاتة": 1752,
+   "السوبر ماركت (أطعمة)": 321,
+   "الأطعمة المجمدة": 498,
+   "لحوم ودواجن": 613,
+   "سمك ومأكولات بحرية": 414,
+   "مقبلات لحوم": 1194,
+   "لحوم ودواجن مجمدة": 267,
+   "سمك مجمد": 15,
+   "خصومات كبيرة": 128,
+   "أفضل سعر": 276,
+   "الأكثر طلبًا": 828,
+   "ركن العروض": 725,
+   "المشروبات": 345,
+   "سناكس": 512,
+   "مستلزمات الغسيل": 664,
+   "المناديل": 300,
+   "مستلزمات الأطفال": 315,
+   "زيت وسمنة": 313,
+   "أرز ومكرونة": 394,
+   "سكر": 392,
+   "قهوة وشاي": 17,
+   "مياه وعصير": 324,
+   "تونة ومعلبات": 342,
+   "بسكويت وحلويات": 413,
+   "منظفات": 443,
+   "السوبر ماركت (كامل)": 385,
+   "المشروبات (كامل)": 372,
+   "أطعمة طازجة": 124,
+   "المخبوزات": 197,
+   "أغذية عضوية وحيوية": 56,
+   "أطعمة مجمدة (كامل)": 111,
+   "الجمال والعناية الشخصية": 578,
+   "مستلزمات الأطفال (كامل)": 241,
+   "أدوات التنظيف المنزلية": 453,
+   "منتجات ورقية": 52,
+   "منتجات المنزل والحدائق": 588,
+   "أدوات مدرسية ومكتبية": 320,
+   "الإلكترونيات والأجهزة المنزلية": 498,
+   "موبيلات والكترونيات": 582,
+   "ألعاب أطفال": 540,
+   "ملابس وحقائب": 254
+  },
+  "deals_by_label": {
+   "الأطعمة المجمدة": 3,
+   "لحوم ودواجن": 2,
+   "خصومات كبيرة": 21,
+   "أفضل سعر": 6,
+   "الأكثر طلبًا": 6,
+   "ركن العروض": 5,
+   "المشروبات": 1,
+   "المناديل": 7,
+   "مستلزمات الأطفال": 17,
+   "منظفات": 16,
+   "المشروبات (كامل)": 1,
+   "السوبر ماركت (كامل)": 1,
+   "مستلزمات الغسيل": 2,
+   "شوكولاتة": 1,
+   "الجمال والعناية الشخصية": 18,
+   "مستلزمات الأطفال (كامل)": 21,
+   "أدوات التنظيف المنزلية": 16,
+   "منتجات المنزل والحدائق": 8,
+   "موبيلات والكترونيات": 23
+  },
+  "discount_bands": {
+   "30-39": 109,
+   "40-49": 56,
+   "50-59": 10,
+   "60-69": 0,
+   "70+": 0
+  },
+  "areas": {
+   "الإسكندرية": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=express=209_Zone02,food=209_Zone01,nonfood=299_Zone02",
+   "سموحة": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=express=703_Zone01,food=202_Zone01,nonfood=299_Zone02",
+   "برج العرب": "mafegy-preferred-delivery-area=Alexandria Governorate, Egypt ; posInfo=food=206_Zone01,nonfood=299_Zone02",
+   "القاهرة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=733_Zone02,food=215_Zone03,nonfood=299_Zone15",
+   "القاهرة الجديدة": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=express=222_Zone01,food=208_Zone01,nonfood=299_Zone11",
+   "المعادي": "mafegy-preferred-delivery-area=Cairo Governorate, Egypt ; posInfo=food=201_Zone02,express=700_Zone02,QCOMM=700_Zone01,nonfood=299_Zone10",
+   "الجيزة": "mafegy-preferred-delivery-area=Giza Governorate, Egypt ; posInfo=express=218_Zone01,food=211_Zone01,nonfood=299_Zone18",
+   "الساحل الشمالي": "mafegy-preferred-delivery-area=Matrouh Governorate, Egypt ; posInfo=food=206_Zone03,nonfood=299_Zone06"
+  }
+ },
+ "__last_send__": {
+  "ts": 1797531380,
+  "alerts_sent": 0,
+  "summary_ok": true,
+  "receipts": [
+   {
+    "chat": "682",
+    "message_id": 398,
+    "ts": 1797531379
+   },
+   {
+    "chat": "027",
+    "message_id": 4363,
+    "ts": 1797531380
+   }
+  ]
+ },
+ "__cursor_g1_الإسكندرية__": {
+  "idx": 0,
+  "page": 21,
+  "ts": 1797528994.9817877
+ },
+ "__cursor_g2_سموحة__": {
+  "idx": 0,
+  "page": 20,
+  "ts": 1797066930.0885422
+ },
+ "__cursor_g5_القاهرة الجديدة__": {
+  "idx": 0,
+  "page": 17,
+  "ts": 1796966151.7663443
+ },
+ "__cursor_g6_المعادي__": {
+  "idx": 0,
+  "page": 13,
+  "ts": 1797528994.9824452
+ },
+ "__cursor_g7_الجيزة__": {
+  "idx": 1,
+  "page": 8,
+  "ts": 1797531379.4109502
+ },
+ "__cursor_g8_الساحل الشمالي__": {
+  "idx": 1,
+  "page": 15,
+  "ts": 1797521593.7171783
+ },
+ "588293": {
+  "discount": 36,
+  "price": 489.99,
+  "ts": 1796951739.8631954
+ },
+ "632557": {
+  "discount": 31,
+  "price": 279.99,
+  "ts": 1796969753.3429782
+ },
+ "632556": {
+  "discount": 31,
+  "price": 279.99,
+  "ts": 1796969753.342979
+ }
+}

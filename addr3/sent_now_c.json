@@ -1,0 +1,575 @@
+{
+  "__LAST_STATS__": {
+    "group": "c",
+    "cats_done": 16,
+    "cats_total": 16,
+    "items": 2473,
+    "sent": 23,
+    "max_disc": 68,
+    "session_healthy": true,
+    "run_id": "50118476936",
+    "stats_written_at": 1797530604,
+    "stats_source": "bot",
+    "area": "الجيزة"
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1796932069
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1796932069
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1796932069
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1796932069
+  },
+  "ASIN_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "PROD_B0HMNR1HNS": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "IMG_31eJSoiBdcL": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "TITLE_valley greens yellow bell pe": {
+    "price": 30.25,
+    "ts": 1796939046
+  },
+  "ASIN_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "PROD_B0CP2LJBY1": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "IMG_318udDxte+L": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "TITLE_bubbles disposable nursing p": {
+    "price": 103.95,
+    "ts": 1796969874
+  },
+  "ASIN_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "PROD_B08WJMNDNB": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "IMG_41-I+GcnzNL": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "TITLE_hero baby follow on formula ": {
+    "price": 212.86,
+    "ts": 1796977029
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1796992745
+  },
+  "ASIN_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1797001751
+  },
+  "PROD_B08WJNQFVH": {
+    "price": 28.68,
+    "ts": 1797001751
+  },
+  "IMG_41C2JM970kL": {
+    "price": 28.68,
+    "ts": 1797001751
+  },
+  "TITLE_speed liquid drain cleaner 1": {
+    "price": 28.68,
+    "ts": 1797001751
+  },
+  "ASIN_B09NW4H146": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "PROD_B09NW4H146": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "IMG_41Aod6jWXSL": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "TITLE_entemah french press coffee ": {
+    "price": 169.21,
+    "ts": 1796992750
+  },
+  "ASIN_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "PROD_B08WJMYB82": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "IMG_31qH-qEArVL": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "TITLE_maxell magic waves air fresh": {
+    "price": 39.9,
+    "ts": 1796992752
+  },
+  "ASIN_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796996670
+  },
+  "PROD_B0HMNQ35QS": {
+    "price": 18.5,
+    "ts": 1796996670
+  },
+  "IMG_31x5uWoV+vL": {
+    "price": 18.5,
+    "ts": 1796996670
+  },
+  "TITLE_valley greens green bell pep": {
+    "price": 18.5,
+    "ts": 1796996670
+  },
+  "ASIN_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797005335
+  },
+  "PROD_B0HH934FF1": {
+    "price": 23.1,
+    "ts": 1797005335
+  },
+  "IMG_31g3y28vZPL": {
+    "price": 23.1,
+    "ts": 1797005335
+  },
+  "TITLE_diva mini foaming hand wash ": {
+    "price": 23.1,
+    "ts": 1797005335
+  },
+  "ASIN_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "PROD_B0BH53YFC9": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "IMG_51iCfxxZ1PL": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "TITLE_fine baby diapers size 2 sma": {
+    "price": 358.83,
+    "ts": 1797043697
+  },
+  "ASIN_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "PROD_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "IMG_41EKqjNoH1L": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "TITLE_extra hygiene wet wipes fres": {
+    "price": 153.3,
+    "ts": 1797057929
+  },
+  "ASIN_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1797529903
+  },
+  "PROD_B0HMNTG79D": {
+    "price": 13.5,
+    "ts": 1797529903
+  },
+  "IMG_31tSdjfHbuL": {
+    "price": 13.5,
+    "ts": 1797529903
+  },
+  "TITLE_valley greens balady lemon 2": {
+    "price": 13.5,
+    "ts": 1797529903
+  },
+  "ASIN_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1797529904
+  },
+  "PROD_B0HMNCDK5Y": {
+    "price": 45,
+    "ts": 1797529904
+  },
+  "IMG_31GqnaG4hjL": {
+    "price": 45,
+    "ts": 1797529904
+  },
+  "TITLE_valley greens navel orange 1": {
+    "price": 45,
+    "ts": 1797529904
+  },
+  "ASIN_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1797529906
+  },
+  "PROD_B0HMNMDJ9S": {
+    "price": 25,
+    "ts": 1797529906
+  },
+  "IMG_41s3f5qR2cL": {
+    "price": 25,
+    "ts": 1797529906
+  },
+  "TITLE_valley greens iceberg lettuc": {
+    "price": 25,
+    "ts": 1797529906
+  },
+  "ASIN_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1797529907
+  },
+  "PROD_B0HMNLJ54Q": {
+    "price": 37,
+    "ts": 1797529907
+  },
+  "IMG_31ylnf7lpcL": {
+    "price": 37,
+    "ts": 1797529907
+  },
+  "TITLE_valley greens peeled garlic ": {
+    "price": 37,
+    "ts": 1797529907
+  },
+  "ASIN_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797529909
+  },
+  "PROD_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797529909
+  },
+  "IMG_41LOGjWd+YL": {
+    "price": 103.32,
+    "ts": 1797529909
+  },
+  "TITLE_veet hair removal cold wax s": {
+    "price": 103.32,
+    "ts": 1797529909
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1797530212
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1797530212
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1797530212
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1797530212
+  },
+  "ASIN_B0FWCVVMFH": {
+    "price": 32.75,
+    "ts": 1797530214
+  },
+  "PROD_B0FWCVVMFH": {
+    "price": 32.75,
+    "ts": 1797530214
+  },
+  "IMG_21s6aKxI3LL": {
+    "price": 32.75,
+    "ts": 1797530214
+  },
+  "TITLE_agrovate chinese garlic": {
+    "price": 32.75,
+    "ts": 1797530214
+  },
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1797530215
+  },
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1797530215
+  },
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1797530215
+  },
+  "TITLE_agrovate fresh bananas": {
+    "price": 59.75,
+    "ts": 1797530215
+  },
+  "ASIN_B0G1ZC4JT7": {
+    "price": 42,
+    "ts": 1797530216
+  },
+  "PROD_B0G1ZC4JT7": {
+    "price": 42,
+    "ts": 1797530216
+  },
+  "IMG_41Qamv9+XHL": {
+    "price": 42,
+    "ts": 1797530216
+  },
+  "TITLE_mafa sweet tangy cherry toma": {
+    "price": 42,
+    "ts": 1797530216
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797530218
+  },
+  "PROD_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797530218
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 13.5,
+    "ts": 1797530218
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 13.5,
+    "ts": 1797530218
+  },
+  "ASIN_B0FWCTW563": {
+    "price": 45.75,
+    "ts": 1797530219
+  },
+  "PROD_B0FWCTW563": {
+    "price": 45.75,
+    "ts": 1797530219
+  },
+  "IMG_21jzAN5EBLL": {
+    "price": 45.75,
+    "ts": 1797530219
+  },
+  "TITLE_agrovate cherry tomatoes": {
+    "price": 45.75,
+    "ts": 1797530219
+  },
+  "ASIN_B0G3V8H5ZJ": {
+    "price": 23,
+    "ts": 1797530221
+  },
+  "PROD_B0G3V8H5ZJ": {
+    "price": 23,
+    "ts": 1797530221
+  },
+  "IMG_216YVMMFBbL": {
+    "price": 23,
+    "ts": 1797530221
+  },
+  "TITLE_fresh pick carrots sliced": {
+    "price": 23,
+    "ts": 1797530221
+  },
+  "ASIN_B07JLTDXHJ": {
+    "price": 161,
+    "ts": 1797530222
+  },
+  "PROD_B07JLTDXHJ": {
+    "price": 161,
+    "ts": 1797530222
+  },
+  "IMG_41IP63DffbL": {
+    "price": 161,
+    "ts": 1797530222
+  },
+  "TITLE_mafa cherry tomato punnet 50": {
+    "price": 161,
+    "ts": 1797530222
+  },
+  "ASIN_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1797530223
+  },
+  "PROD_B0FWCSLLKX": {
+    "price": 54.75,
+    "ts": 1797530223
+  },
+  "IMG_21fIG+jjRZL": {
+    "price": 54.75,
+    "ts": 1797530223
+  },
+  "TITLE_agrovate red bell peppers": {
+    "price": 54.75,
+    "ts": 1797530223
+  },
+  "ASIN_B08X65P9S4": {
+    "price": 42,
+    "ts": 1797530290
+  },
+  "PROD_B08X65P9S4": {
+    "price": 42,
+    "ts": 1797530290
+  },
+  "IMG_31Vn0wepSwL": {
+    "price": 42,
+    "ts": 1797530290
+  },
+  "TITLE_maxell luxury air freshener ": {
+    "price": 42,
+    "ts": 1797530290
+  },
+  "ASIN_B08WJNNKC5": {
+    "price": 42,
+    "ts": 1797530291
+  },
+  "PROD_B08WJNNKC5": {
+    "price": 42,
+    "ts": 1797530291
+  },
+  "IMG_31NyW3drEqL": {
+    "price": 42,
+    "ts": 1797530291
+  },
+  "TITLE_maxell waves oud air freshen": {
+    "price": 42,
+    "ts": 1797530291
+  },
+  "ASIN_B08WJN65HC": {
+    "price": 42,
+    "ts": 1797530293
+  },
+  "PROD_B08WJN65HC": {
+    "price": 42,
+    "ts": 1797530293
+  },
+  "IMG_31f3b6xx5GL": {
+    "price": 42,
+    "ts": 1797530293
+  },
+  "TITLE_maxell magic sprays air fres": {
+    "price": 42,
+    "ts": 1797530293
+  },
+  "ASIN_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1797530294
+  },
+  "PROD_B0FM8C7GXW": {
+    "price": 92.63,
+    "ts": 1797530294
+  },
+  "IMG_31fjQuSETXL": {
+    "price": 92.63,
+    "ts": 1797530294
+  },
+  "TITLE_frida air freshner rose gold": {
+    "price": 92.63,
+    "ts": 1797530294
+  },
+  "ASIN_B08WJJFYT6": {
+    "price": 163.8,
+    "ts": 1797530296
+  },
+  "PROD_B08WJJFYT6": {
+    "price": 163.8,
+    "ts": 1797530296
+  },
+  "IMG_41SEowUuWHL": {
+    "price": 163.8,
+    "ts": 1797530296
+  },
+  "TITLE_maxell magic tablets for dis": {
+    "price": 163.8,
+    "ts": 1797530296
+  },
+  "ASIN_B07G8LX535": {
+    "price": 41.25,
+    "ts": 1797530297
+  },
+  "PROD_B07G8LX535": {
+    "price": 41.25,
+    "ts": 1797530297
+  },
+  "IMG_51wty1M0aTL": {
+    "price": 41.25,
+    "ts": 1797530297
+  },
+  "TITLE_fine kitchen tissue paper su": {
+    "price": 41.25,
+    "ts": 1797530297
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797530406
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797530406
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1797530406
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 39.99,
+    "ts": 1797530406
+  },
+  "ASIN_B08WJKTV74": {
+    "price": 109.02,
+    "ts": 1797530450
+  },
+  "PROD_B08WJKTV74": {
+    "price": 109.02,
+    "ts": 1797530450
+  },
+  "IMG_41MtvC2qxRL": {
+    "price": 109.02,
+    "ts": 1797530450
+  },
+  "TITLE_cerelac 3 fruits with milk": {
+    "price": 109.02,
+    "ts": 1797530450
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1797530469
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1797530469
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1797530469
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1797530469
+  }
+}

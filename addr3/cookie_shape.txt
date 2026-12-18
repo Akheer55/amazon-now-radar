@@ -1,0 +1,5 @@
+items: 9
+on amazon.eg: 9
+with a value: 9
+domains: .amazon.eg, www.amazon.eg
+names: ak_bmsc, csm-hit, i18n-prefs, lc-acbeg, rxc, session-id, session-id-time, session-token, ubid-acbeg

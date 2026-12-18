@@ -1,0 +1,88 @@
+name: noon-egypt-radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = scan and print the offers, send nothing"
+        required: false
+        default: "0"
+      pages:
+        description: "pages per category (50 products each)"
+        required: false
+        default: "6"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noon-radar
+  cancel-in-progress: false
+
+env:
+  MAX_RUN_SECONDS: "5400"
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      # The noon bot is the Jumia bot he already made (Jumia is stopped), so the
+      # token and his own chat id are the secrets already in this repo. The noon
+      # channel id is not a secret.
+      NOON_TELEGRAM_TOKEN: ${{ secrets.JUMIA_TELEGRAM_TOKEN }}
+      NOON_CHAT_ID: "-1002677591847,332574027"
+      NOON_OWNER_CHAT_ID: ${{ secrets.JUMIA_CHAT_ID }}
+      DRY_RUN: ${{ inputs.dry_run }}
+      PAGES_PER_CATEGORY: ${{ inputs.pages }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements-noon.txt
+      - name: noon scan
+        # Every offer goes out as its own message at 3.5s, so a full round runs
+        # about 80 minutes. The timeout is only a backstop: it must outlast a
+        # real round, and the state is saved after every section, so a kill
+        # still leaves the repeat store and cursors matching what went out.
+        run: timeout 6600 python noon_radar.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: noon-round
+          path: out/noon_round.json
+          if-no-files-found: ignore
+          retention-days: 3
+      - name: Save state
+        if: ${{ always() && inputs.dry_run != '1' }}
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          files="sent_noon.json"
+          pushed=0
+          for i in 1 2 3 4 5 6; do
+            # Carry this round's state outside git, then rebuild the attempt on
+            # the newest origin/main so a rejected push from a parallel radar
+            # cannot poison the next try.
+            rm -rf /tmp/statepush && mkdir -p /tmp/statepush
+            for f in $files; do
+              [ -f "$f" ] && cp -f "$f" "/tmp/statepush/$f" || true
+            done
+            git rebase --abort 2>/dev/null || true
+            rm -rf .git/rebase-merge .git/rebase-apply
+            if ! git fetch -q origin main; then sleep 5; continue; fi
+            git reset -q --hard origin/main
+            git clean -qfd . >/dev/null 2>&1 || true
+            cp -rf /tmp/statepush/. . 2>/dev/null || true
+            for f in $files; do
+              if [ -f "$f" ]; then git add -f "$f" 2>/dev/null || true; fi
+            done
+            if ! git diff --cached --quiet; then
+              git commit -qm "state noon" -- . ':(exclude).github'
+            fi
+            if git push -q origin HEAD:main; then pushed=1; break; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          [ "$pushed" = 1 ] || { echo "state commit could not be pushed after 6 tries"; exit 1; }

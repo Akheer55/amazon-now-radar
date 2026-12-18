@@ -1,0 +1,543 @@
+{
+  "ASIN_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796987528
+  },
+  "PROD_B07YP1DG5T": {
+    "price": 392.25,
+    "ts": 1796987528
+  },
+  "IMG_41hz1q1BP7L": {
+    "price": 392.25,
+    "ts": 1796987528
+  },
+  "__LAST_STATS__": {
+    "group": "a",
+    "cats_done": 17,
+    "cats_total": 17,
+    "items": 2147,
+    "sent": 1,
+    "max_disc": 68,
+    "session_healthy": true,
+    "run_id": "50122008553",
+    "stats_written_at": 1797531502,
+    "stats_source": "bot",
+    "area": "الجيزة"
+  },
+  "TITLE_flying goose sriracha hot ch": {
+    "price": 392.25,
+    "ts": 1796987528
+  },
+  "ASIN_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796987863
+  },
+  "PROD_B0BVBQN7WN": {
+    "price": 15.75,
+    "ts": 1796987863
+  },
+  "IMG_51kf3JsjO1L": {
+    "price": 15.75,
+    "ts": 1796987863
+  },
+  "TITLE_knorr hawawshi mix": {
+    "price": 15.75,
+    "ts": 1796987863
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796928050
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1796928050
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1796928050
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1796928050
+  },
+  "ASIN_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "PROD_B0BVBVV1SW": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "IMG_51j2bGuw5OL": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "TITLE_knorr shish tawook mix pack ": {
+    "price": 14.75,
+    "ts": 1796960798
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1796992953
+  },
+  "ASIN_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "PROD_B0DYZYRQRW": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "IMG_210lIaPkCkL": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "TITLE_bobana whitening milk mask f": {
+    "price": 48.29,
+    "ts": 1796993053
+  },
+  "ASIN_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "PROD_B09BF24NDV": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "IMG_41xHrp3GADL": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "TITLE_drakon roll on deodorant 5in": {
+    "price": 206.85,
+    "ts": 1796993055
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1797036155
+  },
+  "ASIN_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1797048750
+  },
+  "PROD_B0FWCVVMFH": {
+    "price": 32.5,
+    "ts": 1797048750
+  },
+  "IMG_21s6aKxI3LL": {
+    "price": 32.5,
+    "ts": 1797048750
+  },
+  "TITLE_agrovate chinese garlic": {
+    "price": 32.5,
+    "ts": 1797048750
+  },
+  "ASIN_B08WJNHK5T": {
+    "price": 11.25,
+    "ts": 1797057883
+  },
+  "PROD_B08WJNHK5T": {
+    "price": 11.25,
+    "ts": 1797057883
+  },
+  "IMG_41vz2SBJS0L": {
+    "price": 11.25,
+    "ts": 1797057883
+  },
+  "TITLE_juhayna pure fruit juice": {
+    "price": 11.25,
+    "ts": 1797057883
+  },
+  "ASIN_B0BVBV1RX1": {
+    "price": 15.75,
+    "ts": 1797063502
+  },
+  "PROD_B0BVBV1RX1": {
+    "price": 15.75,
+    "ts": 1797063502
+  },
+  "IMG_41WSkj6c+7L": {
+    "price": 15.75,
+    "ts": 1797063502
+  },
+  "TITLE_knorr burger mix": {
+    "price": 15.75,
+    "ts": 1797063502
+  },
+  "ASIN_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1797529875
+  },
+  "PROD_B0FWCVN1R9": {
+    "price": 59.75,
+    "ts": 1797529875
+  },
+  "IMG_312DMLrwjgL": {
+    "price": 59.75,
+    "ts": 1797529875
+  },
+  "TITLE_agrovate fresh bananas": {
+    "price": 59.75,
+    "ts": 1797529875
+  },
+  "ASIN_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1797529947
+  },
+  "PROD_B08X49S1Z6": {
+    "price": 28,
+    "ts": 1797529947
+  },
+  "IMG_4135CE8KF1S": {
+    "price": 28,
+    "ts": 1797529947
+  },
+  "TITLE_loacker crispy wafers": {
+    "price": 28,
+    "ts": 1797529947
+  },
+  "ASIN_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797530007
+  },
+  "PROD_B0FTMHYKZ7": {
+    "price": 39.99,
+    "ts": 1797530007
+  },
+  "IMG_413O9O2I9RL": {
+    "price": 39.99,
+    "ts": 1797530007
+  },
+  "TITLE_cadbury dairy milk chocolate": {
+    "price": 39.99,
+    "ts": 1797530007
+  },
+  "ASIN_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1797530093
+  },
+  "PROD_B0BB7X1XTV": {
+    "price": 31,
+    "ts": 1797530093
+  },
+  "IMG_41BcneErDGL": {
+    "price": 31,
+    "ts": 1797530093
+  },
+  "TITLE_mafa carrot 1 kg": {
+    "price": 31,
+    "ts": 1797530093
+  },
+  "ASIN_B07QZNNQZ2": {
+    "price": 18,
+    "ts": 1797530094
+  },
+  "PROD_B07QZNNQZ2": {
+    "price": 18,
+    "ts": 1797530094
+  },
+  "IMG_41Ki9JyzHPL": {
+    "price": 18,
+    "ts": 1797530094
+  },
+  "TITLE_cooks salt 700g": {
+    "price": 18,
+    "ts": 1797530094
+  },
+  "ASIN_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797530095
+  },
+  "PROD_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797530095
+  },
+  "IMG_41vA-NQhq3L": {
+    "price": 18.8,
+    "ts": 1797530095
+  },
+  "TITLE_norica coriander powder": {
+    "price": 18.8,
+    "ts": 1797530095
+  },
+  "ASIN_B0G1ZC4JT7": {
+    "price": 42,
+    "ts": 1797530096
+  },
+  "PROD_B0G1ZC4JT7": {
+    "price": 42,
+    "ts": 1797530096
+  },
+  "IMG_41Qamv9+XHL": {
+    "price": 42,
+    "ts": 1797530096
+  },
+  "TITLE_mafa sweet tangy cherry toma": {
+    "price": 42,
+    "ts": 1797530096
+  },
+  "ASIN_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1797530189
+  },
+  "PROD_B01N6K5YUZ": {
+    "price": 393.7,
+    "ts": 1797530189
+  },
+  "IMG_31Ckuh2g0FL": {
+    "price": 393.7,
+    "ts": 1797530189
+  },
+  "TITLE_maybelline new york fit me m": {
+    "price": 393.7,
+    "ts": 1797530189
+  },
+  "ASIN_B0114C7JQU": {
+    "price": 124.95,
+    "ts": 1797530190
+  },
+  "PROD_B0114C7JQU": {
+    "price": 124.95,
+    "ts": 1797530190
+  },
+  "IMG_31jk3Bykr0L": {
+    "price": 124.95,
+    "ts": 1797530190
+  },
+  "TITLE_bobana hair serum jojoba oil": {
+    "price": 124.95,
+    "ts": 1797530190
+  },
+  "ASIN_B0114E6PQI": {
+    "price": 27.16,
+    "ts": 1797530192
+  },
+  "PROD_B0114E6PQI": {
+    "price": 27.16,
+    "ts": 1797530192
+  },
+  "IMG_41l5ELSIDNL": {
+    "price": 27.16,
+    "ts": 1797530192
+  },
+  "TITLE_bobana vitamin c sheet mask ": {
+    "price": 27.16,
+    "ts": 1797530192
+  },
+  "ASIN_B087XPGSF3": {
+    "price": 210,
+    "ts": 1797530193
+  },
+  "PROD_B087XPGSF3": {
+    "price": 210,
+    "ts": 1797530193
+  },
+  "IMG_21oa0CqeItL": {
+    "price": 210,
+    "ts": 1797530193
+  },
+  "TITLE_beesline whitening roll on d": {
+    "price": 210,
+    "ts": 1797530193
+  },
+  "ASIN_B07PGTTTDH": {
+    "price": 514.5,
+    "ts": 1797530195
+  },
+  "PROD_B07PGTTTDH": {
+    "price": 514.5,
+    "ts": 1797530195
+  },
+  "IMG_31baCntLqCL": {
+    "price": 514.5,
+    "ts": 1797530195
+  },
+  "TITLE_dr althea azulene 147 soothi": {
+    "price": 514.5,
+    "ts": 1797530195
+  },
+  "ASIN_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1797530196
+  },
+  "PROD_B07Y8JTWT3": {
+    "price": 36.21,
+    "ts": 1797530196
+  },
+  "IMG_31sFGfIG5WL": {
+    "price": 36.21,
+    "ts": 1797530196
+  },
+  "TITLE_bobana yogurt spa salt 300gm": {
+    "price": 36.21,
+    "ts": 1797530196
+  },
+  "ASIN_B00H56KCUU": {
+    "price": 327,
+    "ts": 1797530197
+  },
+  "PROD_B00H56KCUU": {
+    "price": 327,
+    "ts": 1797530197
+  },
+  "IMG_21D8553DTLL": {
+    "price": 327,
+    "ts": 1797530197
+  },
+  "TITLE_maybelline new york baby ski": {
+    "price": 327,
+    "ts": 1797530197
+  },
+  "ASIN_B0114C3GDA": {
+    "price": 45.14,
+    "ts": 1797530198
+  },
+  "PROD_B0114C3GDA": {
+    "price": 45.14,
+    "ts": 1797530198
+  },
+  "IMG_31PR0CxGe0L": {
+    "price": 45.14,
+    "ts": 1797530198
+  },
+  "TITLE_bobana bobana shea butter mu": {
+    "price": 45.14,
+    "ts": 1797530198
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1797530282
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1797530282
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1797530282
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1797530282
+  },
+  "ASIN_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1797530283
+  },
+  "PROD_B0H2J2G8NF": {
+    "price": 42,
+    "ts": 1797530283
+  },
+  "IMG_41UyNmllbgL": {
+    "price": 42,
+    "ts": 1797530283
+  },
+  "TITLE_gorilla ultimate watermelon ": {
+    "price": 42,
+    "ts": 1797530283
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797531291
+  },
+  "PROD_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797531291
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 13.5,
+    "ts": 1797531291
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 13.5,
+    "ts": 1797531291
+  },
+  "ASIN_B093G5FLP8": {
+    "price": 25,
+    "ts": 1797530286
+  },
+  "PROD_B093G5FLP8": {
+    "price": 25,
+    "ts": 1797530286
+  },
+  "IMG_41NmtS2Sl7L": {
+    "price": 25,
+    "ts": 1797530286
+  },
+  "TITLE_dobella basil seed drink": {
+    "price": 25,
+    "ts": 1797530286
+  },
+  "ASIN_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1797530329
+  },
+  "PROD_B007BFB27W": {
+    "price": 47.24,
+    "ts": 1797530329
+  },
+  "IMG_515HfLmhGyL": {
+    "price": 47.24,
+    "ts": 1797530329
+  },
+  "TITLE_كيس حلوى جيلي جولد بير من ها": {
+    "price": 47.24,
+    "ts": 1797530329
+  },
+  "ASIN_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797530369
+  },
+  "PROD_B0985CT961": {
+    "price": 20.52,
+    "ts": 1797530369
+  },
+  "IMG_3114A1yMh8L": {
+    "price": 20.52,
+    "ts": 1797530369
+  },
+  "TITLE_wonka stokvis tapes double f": {
+    "price": 20.52,
+    "ts": 1797530369
+  },
+  "ASIN_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797530371
+  },
+  "PROD_B09QJ7PTJG": {
+    "price": 28.08,
+    "ts": 1797530371
+  },
+  "IMG_21uDktqZTTL": {
+    "price": 28.08,
+    "ts": 1797530371
+  },
+  "TITLE_m g 13277 gel white pen 1 co": {
+    "price": 28.08,
+    "ts": 1797530371
+  }
+}

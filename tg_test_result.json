@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "ts": 1797518420,
+ "receipts": [
+  {
+   "chat": "env",
+   "error": "token or chat id missing",
+   "ts": 1797518420
+  }
+ ]
+}
