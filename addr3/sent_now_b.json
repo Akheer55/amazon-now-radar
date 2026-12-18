@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2015,
-    "sent": 0,
+    "items": 2014,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "50296703601",
-    "stats_written_at": 1797598094,
+    "run_id": "50301546439",
+    "stats_written_at": 1797599921,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -235,5 +235,21 @@
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
     "ts": 1797589111
+  },
+  "ASIN_B0BHZMVKBV": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "PROD_B0BHZMVKBV": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "IMG_31kl4CLAOKL": {
+    "price": 18.71,
+    "ts": 1797599542
+  },
+  "TITLE_corona chocolate extra milk ": {
+    "price": 18.71,
+    "ts": 1797599542
   }
 }
