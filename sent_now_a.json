@@ -636,5 +636,21 @@
   "TITLE_tresemmé botanix conditioner": {
     "price": 186.99,
     "ts": 1797600416
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797600545
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797600545
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 120.75,
+    "ts": 1797600545
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 120.75,
+    "ts": 1797600545
   }
 }
