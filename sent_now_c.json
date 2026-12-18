@@ -620,5 +620,37 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1797600208
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797600628
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797600628
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1797600628
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 19.99,
+    "ts": 1797600628
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797600629
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797600629
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1797600629
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1797600629
   }
 }
