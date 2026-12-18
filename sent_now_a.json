@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
@@ -587,5 +588,53 @@
   "TITLE_illuva skin and eyebrow peel": {
     "price": 46.7,
     "ts": 1797596039
+  },
+  "ASIN_B09KV4Z9VK": {
+    "price": 62,
+    "ts": 1797596616
+  },
+  "PROD_B09KV4Z9VK": {
+    "price": 62,
+    "ts": 1797596616
+  },
+  "IMG_510JuG4T8HL": {
+    "price": 62,
+    "ts": 1797596616
+  },
+  "TITLE_tuc original salt biscuit 30": {
+    "price": 62,
+    "ts": 1797596616
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797596673
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797596673
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1797596673
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 19.99,
+    "ts": 1797596673
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797596674
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797596674
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1797596674
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1797596674
   }
 }
