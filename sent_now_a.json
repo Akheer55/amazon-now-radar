@@ -4,14 +4,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2085,
-    "sent": 0,
-    "max_disc": 60,
+    "items": 2122,
+    "sent": 5,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50120543990",
-    "stats_written_at": 1797531108,
+    "run_id": "50278111657",
+    "stats_written_at": 1797591182,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B07YP1DG5T": {
     "price": 392.25,
@@ -672,5 +672,37 @@
   "TITLE_chupa chups milky lollipops": {
     "price": 120.75,
     "ts": 1797591007
+  },
+  "ASIN_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797591127
+  },
+  "PROD_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797591127
+  },
+  "IMG_416I6VFEoQL": {
+    "price": 54.99,
+    "ts": 1797591127
+  },
+  "TITLE_cadbury chocolate bar": {
+    "price": 54.99,
+    "ts": 1797591127
+  },
+  "ASIN_B0BVBVV1SW": {
+    "price": 12.53,
+    "ts": 1797591143
+  },
+  "PROD_B0BVBVV1SW": {
+    "price": 12.53,
+    "ts": 1797591143
+  },
+  "IMG_51j2bGuw5OL": {
+    "price": 12.53,
+    "ts": 1797591143
+  },
+  "TITLE_knorr shish tawook mix pack ": {
+    "price": 12.53,
+    "ts": 1797591143
   }
 }
