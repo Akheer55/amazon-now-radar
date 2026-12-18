@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2522,
-    "sent": 1,
+    "items": 2536,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50403084913",
-    "stats_written_at": 1797634250,
+    "run_id": "50407492213",
+    "stats_written_at": 1797636018,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -190,19 +190,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797633873
+    "ts": 1797635653
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797633873
+    "ts": 1797635653
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797633873
+    "ts": 1797635653
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797633873
+    "ts": 1797635653
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -555,5 +555,21 @@
   "TITLE_mafaza texas marinated wing ": {
     "price": 84,
     "ts": 1797608555
+  },
+  "ASIN_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "PROD_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "IMG_41tSelSxbCL": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "TITLE_moro peanuts nougat bar coat": {
+    "price": 9.99,
+    "ts": 1797635822
   }
 }

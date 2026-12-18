@@ -1,21 +1,37 @@
 {
- "ts": 1797634250,
+ "ts": 1797636018,
  "receipts": [
   {
-   "ts": 1797633873,
+   "ts": 1797635653,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2884
+   "message_id": 2895
   },
   {
-   "ts": 1797633873,
+   "ts": 1797635653,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26719
+   "message_id": 26733
+  },
+  {
+   "ts": 1797635822,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Moro Peanuts - Nougat bar coated with caramel & peanuts (35g)\n💰 9.99 جنيه بدل 20\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GSZNMQKG",
+   "photo": true,
+   "message_id": 2897
+  },
+  {
+   "ts": 1797635822,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Moro Peanuts - Nougat bar coated with caramel & peanuts (35g)\n💰 9.99 جنيه بدل 20\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GSZNMQKG",
+   "photo": true,
+   "message_id": 26736
   }
  ]
 }
