@@ -639,5 +639,21 @@
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
     "ts": 1797590314
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797590355
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 120.75,
+    "ts": 1797590355
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 120.75,
+    "ts": 1797590355
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 120.75,
+    "ts": 1797590355
   }
 }
