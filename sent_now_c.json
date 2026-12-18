@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2532,
+    "items": 2568,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50284525236",
-    "stats_written_at": 1797593626,
+    "run_id": "50281279535",
+    "stats_written_at": 1797593126,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
@@ -719,35 +718,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797593249
+    "ts": 1797593863
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797593249
+    "ts": 1797593863
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797593249
+    "ts": 1797593863
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797593249
+    "ts": 1797593863
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797593250
+    "ts": 1797593865
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797593250
+    "ts": 1797593865
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797593250
+    "ts": 1797593865
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797593250
+    "ts": 1797593865
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
