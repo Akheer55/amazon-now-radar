@@ -1,149 +1,37 @@
 {
- "ts": 1797589433,
+ "ts": 1797591068,
  "receipts": [
   {
-   "ts": 1797588710,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Fresh Roots Mushrooms\n💰 78.75 جنيه بدل 122.75\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09GLLGL7B",
-   "photo": true,
-   "message_id": 2440
-  },
-  {
-   "ts": 1797588711,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 36% في أمازون ناو\n📦 Fresh Roots Mushrooms\n💰 78.75 جنيه بدل 122.75\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09GLLGL7B",
-   "photo": false,
-   "message_id": 26189
-  },
-  {
-   "ts": 1797588712,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Fresh Roots Lemons\n💰 28.75 جنيه بدل 48.75\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09GLK96SQ",
-   "photo": true,
-   "message_id": 2441
-  },
-  {
-   "ts": 1797588712,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 41% في أمازون ناو\n📦 Fresh Roots Lemons\n💰 28.75 جنيه بدل 48.75\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B09GLK96SQ",
-   "photo": true,
-   "message_id": 26190
-  },
-  {
-   "ts": 1797588713,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 JOHNSON'S Baby Bedtime Oil For Babies, Soothes And Moisturizes Skin, Clinically Proven Gentle Formula Ideal For Sensitive Skin, Helps Your Baby Sleep 200ML\n💰 99.75 جنيه بدل 154.43\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07F3QHP22",
-   "photo": true,
-   "message_id": 2442
-  },
-  {
-   "ts": 1797588714,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 JOHNSON'S Baby Bedtime Oil For Babies, Soothes And Moisturizes Skin, Clinically Proven Gentle Formula Ideal For Sensitive Skin, Helps Your Baby Sleep 200ML\n💰 99.75 جنيه بدل 154.43\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07F3QHP22",
-   "photo": true,
-   "message_id": 26191
-  },
-  {
-   "ts": 1797589045,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V",
-   "photo": true,
-   "message_id": 2452
-  },
-  {
-   "ts": 1797589046,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V",
-   "photo": true,
-   "message_id": 26202
-  },
-  {
-   "ts": 1797589047,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
-   "photo": true,
-   "message_id": 2453
-  },
-  {
-   "ts": 1797589047,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
-   "photo": true,
-   "message_id": 26203
-  },
-  {
-   "ts": 1797589048,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Agrovate Iceberg Lettuce\n💰 24.75 جنيه بدل 43.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSS4VT",
-   "photo": true,
-   "message_id": 2454
-  },
-  {
-   "ts": 1797589048,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Agrovate Iceberg Lettuce\n💰 24.75 جنيه بدل 43.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCSS4VT",
-   "photo": true,
-   "message_id": 26204
-  },
-  {
-   "ts": 1797589049,
+   "ts": 1797590689,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2455
+   "message_id": 2504
   },
   {
-   "ts": 1797589050,
+   "ts": 1797590690,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26205
+   "message_id": 26256
   },
   {
-   "ts": 1797589050,
+   "ts": 1797590691,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 2456
+   "message_id": 2505
   },
   {
-   "ts": 1797589051,
+   "ts": 1797590691,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26206
-  },
-  {
-   "ts": 1797589276,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
-   "photo": true,
-   "message_id": 2459
-  },
-  {
-   "ts": 1797589276,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 39% في أمازون ناو\n📦 Hero Baby Follow-on Formula Milk Stage2-400g\n💰 212.86 جنيه بدل 349.75\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08WJMNDNB",
-   "photo": true,
-   "message_id": 26209
+   "message_id": 26257
   }
  ]
 }
