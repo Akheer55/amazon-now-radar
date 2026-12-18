@@ -3,110 +3,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2119,
-    "sent": 1,
+    "items": 2116,
+    "sent": 3,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50295560245",
-    "stats_written_at": 1797597718,
+    "run_id": "50300367498",
+    "stats_written_at": 1797599523,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1796992537
-  },
-  "PROD_B08WJKLXG7": {
-    "price": 40,
-    "ts": 1796992537
-  },
-  "IMG_31+Ce2oALxL": {
-    "price": 40,
-    "ts": 1796992537
-  },
-  "TITLE_cooks custard": {
-    "price": 40,
-    "ts": 1796992537
-  },
-  "ASIN_B0FWCD6MVF": {
-    "price": 155,
-    "ts": 1796992539
-  },
-  "PROD_B0FWCD6MVF": {
-    "price": 155,
-    "ts": 1796992539
-  },
-  "IMG_41YCpVjmXwL": {
-    "price": 155,
-    "ts": 1796992539
-  },
-  "TITLE_mafaza beef frankfurters": {
-    "price": 155,
-    "ts": 1796992539
-  },
-  "ASIN_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1796992542
-  },
-  "PROD_B0FKN8Z6ZQ": {
-    "price": 28.2,
-    "ts": 1796992542
-  },
-  "IMG_41bod31xTzL": {
-    "price": 28.2,
-    "ts": 1796992542
-  },
-  "TITLE_norica ground cumin powder": {
-    "price": 28.2,
-    "ts": 1796992542
-  },
-  "ASIN_B0DYZYRQRW": {
-    "price": 48.29,
-    "ts": 1796992642
-  },
-  "PROD_B0DYZYRQRW": {
-    "price": 48.29,
-    "ts": 1796992642
-  },
-  "IMG_210lIaPkCkL": {
-    "price": 48.29,
-    "ts": 1796992642
-  },
-  "TITLE_bobana whitening milk mask f": {
-    "price": 48.29,
-    "ts": 1796992642
-  },
-  "ASIN_B09BF24NDV": {
-    "price": 206.85,
-    "ts": 1796992644
-  },
-  "PROD_B09BF24NDV": {
-    "price": 206.85,
-    "ts": 1796992644
-  },
-  "IMG_41xHrp3GADL": {
-    "price": 206.85,
-    "ts": 1796992644
-  },
-  "TITLE_drakon roll on deodorant 5in": {
-    "price": 206.85,
-    "ts": 1796992644
-  },
-  "ASIN_B0114E0CJ4": {
-    "price": 47.24,
-    "ts": 1796992647
-  },
-  "PROD_B0114E0CJ4": {
-    "price": 47.24,
-    "ts": 1796992647
-  },
-  "IMG_31bwfI91BXL": {
-    "price": 47.24,
-    "ts": 1796992647
-  },
-  "TITLE_bobana whitening milk mask w": {
-    "price": 47.24,
-    "ts": 1796992647
   },
   "ASIN_B0FWCVVMFH": {
     "price": 32.5,
@@ -610,19 +514,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797599314
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797599314
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797599314
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797599314
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -671,5 +575,37 @@
   "TITLE_knorr shish tawook mix pack ": {
     "price": 12.53,
     "ts": 1797590493
+  },
+  "ASIN_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797599124
+  },
+  "PROD_B0FKN8Z6ZQ": {
+    "price": 28.2,
+    "ts": 1797599124
+  },
+  "IMG_41bod31xTzL": {
+    "price": 28.2,
+    "ts": 1797599124
+  },
+  "TITLE_norica ground cumin powder": {
+    "price": 28.2,
+    "ts": 1797599124
+  },
+  "ASIN_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1797599125
+  },
+  "PROD_B08WJKLXG7": {
+    "price": 40,
+    "ts": 1797599125
+  },
+  "IMG_31+Ce2oALxL": {
+    "price": 40,
+    "ts": 1797599125
+  },
+  "TITLE_cooks custard": {
+    "price": 40,
+    "ts": 1797599125
   }
 }
