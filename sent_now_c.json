@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -11,22 +12,6 @@
     "stats_written_at": 1797605442,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B08WJNQFVH": {
-    "price": 28.68,
-    "ts": 1797001751
-  },
-  "PROD_B08WJNQFVH": {
-    "price": 28.68,
-    "ts": 1797001751
-  },
-  "IMG_41C2JM970kL": {
-    "price": 28.68,
-    "ts": 1797001751
-  },
-  "TITLE_speed liquid drain cleaner 1": {
-    "price": 28.68,
-    "ts": 1797001751
   },
   "ASIN_B0HH934FF1": {
     "price": 23.1,
@@ -571,5 +556,37 @@
   "TITLE_hero baby follow on formula ": {
     "price": 212.86,
     "ts": 1797589276
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797607349
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797607349
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797607349
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797607349
+  },
+  "ASIN_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797607350
+  },
+  "PROD_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797607350
+  },
+  "IMG_41ZdeXO0A2L": {
+    "price": 24.21,
+    "ts": 1797607350
+  },
+  "TITLE_xingzhe metal hair band blac": {
+    "price": 24.21,
+    "ts": 1797607350
   }
 }
