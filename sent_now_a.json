@@ -1,33 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2121,
-    "sent": 1,
+    "items": 2129,
+    "sent": 8,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50281268080",
-    "stats_written_at": 1797592280,
+    "run_id": "50276500092",
+    "stats_written_at": 1797590532,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
-  },
-  "ASIN_B07YP1DG5T": {
-    "price": 392.25,
-    "ts": 1796987093
-  },
-  "PROD_B07YP1DG5T": {
-    "price": 392.25,
-    "ts": 1796987093
-  },
-  "IMG_41hz1q1BP7L": {
-    "price": 392.25,
-    "ts": 1796987093
-  },
-  "TITLE_flying goose sriracha hot ch": {
-    "price": 392.25,
-    "ts": 1796987093
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08WJKLXG7": {
     "price": 40,
@@ -627,82 +610,66 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592069
+    "ts": 1797592758
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797592069
+    "ts": 1797592758
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797592069
+    "ts": 1797592758
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797592069
-  },
-  "ASIN_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797590885
-  },
-  "PROD_B07VRSTQ7Z": {
-    "price": 46.7,
-    "ts": 1797590885
-  },
-  "IMG_41C6bUF6C9L": {
-    "price": 46.7,
-    "ts": 1797590885
-  },
-  "TITLE_illuva skin and eyebrow peel": {
-    "price": 46.7,
-    "ts": 1797590885
+    "ts": 1797592758
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
-    "ts": 1797591007
+    "ts": 1797590355
   },
   "PROD_B00EOLEXD6": {
     "price": 120.75,
-    "ts": 1797591007
+    "ts": 1797590355
   },
   "IMG_41oTzxSZTdL": {
     "price": 120.75,
-    "ts": 1797591007
+    "ts": 1797590355
   },
   "TITLE_chupa chups milky lollipops": {
     "price": 120.75,
-    "ts": 1797591007
+    "ts": 1797590355
   },
   "ASIN_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797591127
+    "ts": 1797590477
   },
   "PROD_B083PGNGWB": {
     "price": 54.99,
-    "ts": 1797591127
+    "ts": 1797590477
   },
   "IMG_416I6VFEoQL": {
     "price": 54.99,
-    "ts": 1797591127
+    "ts": 1797590477
   },
   "TITLE_cadbury chocolate bar": {
     "price": 54.99,
-    "ts": 1797591127
+    "ts": 1797590477
   },
   "ASIN_B0BVBVV1SW": {
     "price": 12.53,
-    "ts": 1797591143
+    "ts": 1797590493
   },
   "PROD_B0BVBVV1SW": {
     "price": 12.53,
-    "ts": 1797591143
+    "ts": 1797590493
   },
   "IMG_51j2bGuw5OL": {
     "price": 12.53,
-    "ts": 1797591143
+    "ts": 1797590493
   },
   "TITLE_knorr shish tawook mix pack ": {
     "price": 12.53,
-    "ts": 1797591143
+    "ts": 1797590493
   }
 }
