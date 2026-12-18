@@ -3,46 +3,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2006,
-    "sent": 0,
+    "items": 2024,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "50122008553",
-    "stats_written_at": 1797531479,
+    "run_id": "50272748811",
+    "stats_written_at": 1797589485,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1796928089
-  },
-  "ASIN_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "PROD_B0BGJGH7BF": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "IMG_41aLip22HVL": {
-    "price": 294,
-    "ts": 1796944245
-  },
-  "TITLE_كرياتين بدون نكهة 150 جم قد ": {
-    "price": 294,
-    "ts": 1796944245
   },
   "ASIN_B007BFB27W": {
     "price": 47.24,
@@ -251,5 +219,21 @@
   "TITLE_feba balsam plus sensitive d": {
     "price": 47.25,
     "ts": 1797530471
+  },
+  "ASIN_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "PROD_B0BHZPTPY2": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "IMG_41iSLxMeJGL": {
+    "price": 18.71,
+    "ts": 1797589111
+  },
+  "TITLE_corona dark chocolate bar": {
+    "price": 18.71,
+    "ts": 1797589111
   }
 }
