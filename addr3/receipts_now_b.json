@@ -1,37 +1,4 @@
 {
- "ts": 1797608901,
- "receipts": [
-  {
-   "ts": 1797608360,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hipro Mixed Berry Yogurt Drink\n💰 44 جنيه بدل 70\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1YLM4PQ",
-   "photo": true,
-   "message_id": 2669
-  },
-  {
-   "ts": 1797608361,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Hipro Mixed Berry Yogurt Drink\n💰 44 جنيه بدل 70\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0G1YLM4PQ",
-   "photo": true,
-   "message_id": 26456
-  },
-  {
-   "ts": 1797608362,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Yopolis Greek Yoghurt\n💰 22 جنيه بدل 44\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWKHY1RD",
-   "photo": true,
-   "message_id": 2670
-  },
-  {
-   "ts": 1797608362,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Yopolis Greek Yoghurt\n💰 22 جنيه بدل 44\n🏷 القسم: عروض إضافية 1\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWKHY1RD",
-   "photo": true,
-   "message_id": 26457
-  }
- ]
+ "ts": 1797610718,
+ "receipts": []
 }
