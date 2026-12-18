@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1955,
-    "sent": 0,
+    "items": 2002,
+    "sent": 2,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "50322737109",
-    "stats_written_at": 1797607092,
+    "run_id": "50328482015",
+    "stats_written_at": 1797608901,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -251,5 +251,37 @@
   "TITLE_corona chocolate extra milk ": {
     "price": 18.71,
     "ts": 1797599542
+  },
+  "ASIN_B0G1YLM4PQ": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "PROD_B0G1YLM4PQ": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "IMG_31HvyzIq6NL": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "TITLE_hipro mixed berry yogurt dri": {
+    "price": 44,
+    "ts": 1797608361
+  },
+  "ASIN_B0FWKHY1RD": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "PROD_B0FWKHY1RD": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "IMG_41Koa+WQ+GL": {
+    "price": 22,
+    "ts": 1797608362
+  },
+  "TITLE_yopolis greek yoghurt": {
+    "price": 22,
+    "ts": 1797608362
   }
 }
