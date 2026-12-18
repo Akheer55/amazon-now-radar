@@ -16,14 +16,14 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2176,
-    "sent": 7,
+    "items": 2122,
+    "sent": 8,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50272748811",
-    "stats_written_at": 1797589161,
+    "run_id": "50275021409",
+    "stats_written_at": 1797590179,
     "stats_source": "bot",
-    "area": "الجيزة"
+    "area": "ALEXANDRIA"
   },
   "TITLE_flying goose sriracha hot ch": {
     "price": 392.25,
@@ -700,5 +700,21 @@
   "TITLE_chupa chups milky lollipops": {
     "price": 120.75,
     "ts": 1797590002
+  },
+  "ASIN_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797590125
+  },
+  "PROD_B083PGNGWB": {
+    "price": 54.99,
+    "ts": 1797590125
+  },
+  "IMG_416I6VFEoQL": {
+    "price": 54.99,
+    "ts": 1797590125
+  },
+  "TITLE_cadbury chocolate bar": {
+    "price": 54.99,
+    "ts": 1797590125
   }
 }
