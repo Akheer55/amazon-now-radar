@@ -1,37 +1,37 @@
 {
- "ts": 1797601846,
+ "ts": 1797603662,
  "receipts": [
   {
-   "ts": 1797601462,
+   "ts": 1797603279,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2609
+   "message_id": 2622
   },
   {
-   "ts": 1797601463,
+   "ts": 1797603291,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26382
+   "message_id": 26400
   },
   {
-   "ts": 1797601464,
+   "ts": 1797603294,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
-   "photo": true,
-   "message_id": 2610
-  },
-  {
-   "ts": 1797601465,
-   "status": 200,
-   "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": false,
-   "message_id": 26383
+   "message_id": 2623
+  },
+  {
+   "ts": 1797603294,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
+   "photo": true,
+   "message_id": 26401
   }
  ]
 }
