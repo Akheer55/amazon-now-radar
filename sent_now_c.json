@@ -652,5 +652,21 @@
   "TITLE_mafaza whole chicken": {
     "price": 171,
     "ts": 1797611446
+  },
+  "ASIN_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797611515
+  },
+  "PROD_B08WJJNGWH": {
+    "price": 92.57,
+    "ts": 1797611515
+  },
+  "IMG_31crP8RQYrL": {
+    "price": 92.57,
+    "ts": 1797611515
+  },
+  "TITLE_johnson s baby bath sleep ti": {
+    "price": 92.57,
+    "ts": 1797611515
   }
 }
