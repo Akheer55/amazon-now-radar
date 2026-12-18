@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2033,
-    "sent": 1,
-    "max_disc": 53,
+    "items": 2006,
+    "sent": 0,
+    "max_disc": 58,
     "session_healthy": true,
-    "run_id": "50271810142",
-    "stats_written_at": 1797588788,
+    "run_id": "50122008553",
+    "stats_written_at": 1797531479,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "الجيزة"
   },
   "ASIN_B007BFB27W": {
     "price": 47.24,
@@ -173,180 +172,68 @@
     "price": 1432.8,
     "ts": 1797530236
   },
-  "ASIN_B0FWK1BKBV": {
-    "price": 46,
-    "ts": 1797530764
-  },
-  "PROD_B0FWK1BKBV": {
-    "price": 46,
-    "ts": 1797530764
-  },
-  "IMG_41F6uz-XCtL": {
-    "price": 46,
-    "ts": 1797530764
-  },
-  "TITLE_shahd chicken liver": {
-    "price": 46,
-    "ts": 1797530764
-  },
-  "ASIN_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797530766
-  },
-  "PROD_B0G1YLM4PQ": {
-    "price": 44,
-    "ts": 1797530766
-  },
-  "IMG_31HvyzIq6NL": {
-    "price": 44,
-    "ts": 1797530766
-  },
-  "TITLE_hipro mixed berry yogurt dri": {
-    "price": 44,
-    "ts": 1797530766
-  },
-  "ASIN_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797530942
-  },
-  "PROD_B09KV4Z9VK": {
-    "price": 62,
-    "ts": 1797530942
-  },
-  "IMG_510JuG4T8HL": {
-    "price": 62,
-    "ts": 1797530942
-  },
-  "TITLE_tuc original salt biscuit 30": {
-    "price": 62,
-    "ts": 1797530942
-  },
-  "ASIN_B0G1YKR39H": {
-    "price": 7,
-    "ts": 1797531027
-  },
-  "PROD_B0G1YKR39H": {
-    "price": 7,
-    "ts": 1797531027
-  },
-  "IMG_512mEmKbAdL": {
-    "price": 7,
-    "ts": 1797531027
-  },
-  "TITLE_danone plain yoghurt cup": {
-    "price": 7,
-    "ts": 1797531027
-  },
-  "ASIN_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797531029
-  },
-  "PROD_B07K827QNR": {
-    "price": 8.28,
-    "ts": 1797531029
-  },
-  "IMG_41868WHl3pL": {
-    "price": 8.28,
-    "ts": 1797531029
-  },
-  "TITLE_almarai treats yogurt": {
-    "price": 8.28,
-    "ts": 1797531029
-  },
-  "ASIN_B0G25Z4JPS": {
-    "price": 5,
-    "ts": 1797531098
-  },
-  "PROD_B0G25Z4JPS": {
-    "price": 5,
-    "ts": 1797531098
-  },
-  "IMG_41Kn77naMHL": {
-    "price": 5,
-    "ts": 1797531098
-  },
-  "TITLE_rich bake lebanese bread": {
-    "price": 5,
-    "ts": 1797531098
-  },
   "ASIN_B0FXH2PZ4Q": {
     "price": 25.2,
-    "ts": 1797531161
+    "ts": 1797530336
   },
   "PROD_B0FXH2PZ4Q": {
     "price": 25.2,
-    "ts": 1797531161
+    "ts": 1797530336
   },
   "IMG_216OADOxwEL": {
     "price": 25.2,
-    "ts": 1797531161
+    "ts": 1797530336
   },
   "TITLE_waterkind electrolyte sparkl": {
     "price": 25.2,
-    "ts": 1797531161
-  },
-  "ASIN_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797531207
-  },
-  "PROD_B0854HDBYB": {
-    "price": 78.7,
-    "ts": 1797531207
-  },
-  "IMG_41bIav5qYmL": {
-    "price": 78.7,
-    "ts": 1797531207
-  },
-  "TITLE_lipton yellow label black te": {
-    "price": 78.7,
-    "ts": 1797531207
+    "ts": 1797530336
   },
   "ASIN_B08WJKTV74": {
     "price": 109.02,
-    "ts": 1797531257
+    "ts": 1797530423
   },
   "PROD_B08WJKTV74": {
     "price": 109.02,
-    "ts": 1797531257
+    "ts": 1797530423
   },
   "IMG_41MtvC2qxRL": {
     "price": 109.02,
-    "ts": 1797531257
+    "ts": 1797530423
   },
   "TITLE_cerelac 3 fruits with milk": {
     "price": 109.02,
-    "ts": 1797531257
+    "ts": 1797530423
   },
   "ASIN_B08WJN74WN": {
     "price": 47.25,
-    "ts": 1797531302
+    "ts": 1797530471
   },
   "PROD_B08WJN74WN": {
     "price": 47.25,
-    "ts": 1797531302
+    "ts": 1797530471
   },
   "IMG_413iNVxeiOL": {
     "price": 47.25,
-    "ts": 1797531302
+    "ts": 1797530471
   },
   "TITLE_feba balsam plus sensitive d": {
     "price": 47.25,
-    "ts": 1797531302
+    "ts": 1797530471
   },
   "ASIN_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1797588407
+    "ts": 1797589111
   },
   "PROD_B0BHZPTPY2": {
     "price": 18.71,
-    "ts": 1797588407
+    "ts": 1797589111
   },
   "IMG_41iSLxMeJGL": {
     "price": 18.71,
-    "ts": 1797588407
+    "ts": 1797589111
   },
   "TITLE_corona dark chocolate bar": {
     "price": 18.71,
-    "ts": 1797588407
+    "ts": 1797589111
   }
 }
