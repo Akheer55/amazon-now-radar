@@ -668,5 +668,69 @@
   "TITLE_johnson s baby bedtime oil f": {
     "price": 99.75,
     "ts": 1797588200
+  },
+  "ASIN_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1797588533
+  },
+  "PROD_B0FWCQBG1V": {
+    "price": 17.25,
+    "ts": 1797588533
+  },
+  "IMG_31CEuK6Hp8L": {
+    "price": 17.25,
+    "ts": 1797588533
+  },
+  "TITLE_agrovate fresh beetroot": {
+    "price": 17.25,
+    "ts": 1797588533
+  },
+  "ASIN_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797588534
+  },
+  "PROD_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797588534
+  },
+  "IMG_21H+4dcqyyL": {
+    "price": 32.5,
+    "ts": 1797588534
+  },
+  "TITLE_fresh roots tomatoes": {
+    "price": 32.5,
+    "ts": 1797588534
+  },
+  "ASIN_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797588535
+  },
+  "PROD_B0FWCY234L": {
+    "price": 13.5,
+    "ts": 1797588535
+  },
+  "IMG_21v4OhS2glL": {
+    "price": 13.5,
+    "ts": 1797588535
+  },
+  "TITLE_agrovate fresh lemons": {
+    "price": 13.5,
+    "ts": 1797588535
+  },
+  "ASIN_B0FWCV5Z2G": {
+    "price": 17.75,
+    "ts": 1797588537
+  },
+  "PROD_B0FWCV5Z2G": {
+    "price": 17.75,
+    "ts": 1797588537
+  },
+  "IMG_21BBecwrWfL": {
+    "price": 17.75,
+    "ts": 1797588537
+  },
+  "TITLE_agrovate red hot peppers": {
+    "price": 17.75,
+    "ts": 1797588537
   }
 }
