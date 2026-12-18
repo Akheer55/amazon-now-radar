@@ -1,21 +1,165 @@
 {
- "ts": 1797531166,
+ "ts": 1797590710,
  "receipts": [
   {
-   "ts": 1797530812,
+   "ts": 1797589984,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 JOHNSON'S Baby Bedtime Oil For Babies, Soothes And Moisturizes Skin, Clinically Proven Gentle Formula Ideal For Sensitive Skin, Helps Your Baby Sleep 200ML\n💰 99.75 جنيه بدل 154.43\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07F3QHP22",
    "photo": true,
-   "message_id": 2118
+   "message_id": 2478
   },
   {
-   "ts": 1797530813,
+   "ts": 1797589985,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Fresh Pick Iceberg Lettuce\n💰 15 جنيه بدل 30\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G3V8FMSD",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 JOHNSON'S Baby Bedtime Oil For Babies, Soothes And Moisturizes Skin, Clinically Proven Gentle Formula Ideal For Sensitive Skin, Helps Your Baby Sleep 200ML\n💰 99.75 جنيه بدل 154.43\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B07F3QHP22",
    "photo": true,
-   "message_id": 25791
+   "message_id": 26229
+  },
+  {
+   "ts": 1797589985,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Other Fresh Keeping Bags Food Cover, Reusable Bowl Covers Stretch Lids for Food Containers, Elastic Storage for Meal Prep Dish Plate, Family Outdoor Picnic Transparent\n💰 20.85 جنيه بدل 39.99\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09H6LZR7Y",
+   "photo": true,
+   "message_id": 2479
+  },
+  {
+   "ts": 1797589986,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 48% في أمازون ناو\n📦 Other Fresh Keeping Bags Food Cover, Reusable Bowl Covers Stretch Lids for Food Containers, Elastic Storage for Meal Prep Dish Plate, Family Outdoor Picnic Transparent\n💰 20.85 جنيه بدل 39.99\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09H6LZR7Y",
+   "photo": true,
+   "message_id": 26230
+  },
+  {
+   "ts": 1797590315,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V",
+   "photo": true,
+   "message_id": 2493
+  },
+  {
+   "ts": 1797590315,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 42% في أمازون ناو\n📦 Agrovate Fresh Beetroot\n💰 17.25 جنيه بدل 29.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCQBG1V",
+   "photo": true,
+   "message_id": 26245
+  },
+  {
+   "ts": 1797590316,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
+   "photo": true,
+   "message_id": 2494
+  },
+  {
+   "ts": 1797590317,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Fresh Roots Tomatoes\n💰 32.5 جنيه بدل 49.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY94ZV",
+   "photo": true,
+   "message_id": 26246
+  },
+  {
+   "ts": 1797590318,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 2495
+  },
+  {
+   "ts": 1797590318,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
+   "photo": true,
+   "message_id": 26247
+  },
+  {
+   "ts": 1797590319,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
+   "photo": true,
+   "message_id": 2496
+  },
+  {
+   "ts": 1797590320,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
+   "photo": true,
+   "message_id": 26248
+  },
+  {
+   "ts": 1797590503,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 2500
+  },
+  {
+   "ts": 1797590504,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 26252
+  },
+  {
+   "ts": 1797590505,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 2501
+  },
+  {
+   "ts": 1797590505,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 26253
+  },
+  {
+   "ts": 1797590506,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 2502
+  },
+  {
+   "ts": 1797590507,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 26254
+  },
+  {
+   "ts": 1797590550,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
+   "photo": true,
+   "message_id": 2503
+  },
+  {
+   "ts": 1797590551,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 JOHNSON’S Baby Bath, Sleep Time, 300ml | Gentle Formula with Lavender and Chamomile to Help Calm and Relax Your Baby, Soothing Nighttime Bath for a Peaceful Sleep\n💰 92.57 جنيه بدل 146\n🏷 القسم: قسم ناو (215021807031)\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B08WJJNGWH",
+   "photo": true,
+   "message_id": 26255
   }
  ]
 }
