@@ -555,5 +555,21 @@
   "TITLE_mafaza texas marinated wing ": {
     "price": 84,
     "ts": 1797608555
+  },
+  "ASIN_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "PROD_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "IMG_41tSelSxbCL": {
+    "price": 9.99,
+    "ts": 1797635822
+  },
+  "TITLE_moro peanuts nougat bar coat": {
+    "price": 9.99,
+    "ts": 1797635822
   }
 }
