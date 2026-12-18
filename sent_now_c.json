@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -11,22 +12,6 @@
     "stats_written_at": 1797596038,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B01BUEK1OE": {
-    "price": 15,
-    "ts": 1796992329
-  },
-  "PROD_B01BUEK1OE": {
-    "price": 15,
-    "ts": 1796992329
-  },
-  "IMG_418NU1Gl1WL": {
-    "price": 15,
-    "ts": 1796992329
-  },
-  "TITLE_mafa iceberg 1 pc": {
-    "price": 15,
-    "ts": 1796992329
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
@@ -43,54 +28,6 @@
   "TITLE_speed liquid drain cleaner 1": {
     "price": 28.68,
     "ts": 1797003152
-  },
-  "ASIN_B07MJM1LVJ": {
-    "price": 103.32,
-    "ts": 1796992333
-  },
-  "PROD_B07MJM1LVJ": {
-    "price": 103.32,
-    "ts": 1796992333
-  },
-  "IMG_41LOGjWd+YL": {
-    "price": 103.32,
-    "ts": 1796992333
-  },
-  "TITLE_veet hair removal cold wax s": {
-    "price": 103.32,
-    "ts": 1796992333
-  },
-  "ASIN_B08WJMYB82": {
-    "price": 39.9,
-    "ts": 1796992336
-  },
-  "PROD_B08WJMYB82": {
-    "price": 39.9,
-    "ts": 1796992336
-  },
-  "IMG_31qH-qEArVL": {
-    "price": 39.9,
-    "ts": 1796992336
-  },
-  "TITLE_maxell magic waves air fresh": {
-    "price": 39.9,
-    "ts": 1796992336
-  },
-  "ASIN_B01GBK9K8U": {
-    "price": 231,
-    "ts": 1796992582
-  },
-  "PROD_B01GBK9K8U": {
-    "price": 231,
-    "ts": 1796992582
-  },
-  "IMG_41Yx353gFoL": {
-    "price": 231,
-    "ts": 1796992582
-  },
-  "TITLE_tchibo gold selection coffee": {
-    "price": 231,
-    "ts": 1796992582
   },
   "ASIN_B0HMNQ35QS": {
     "price": 18.5,
@@ -811,5 +748,37 @@
   "TITLE_johnson s baby bath sleep ti": {
     "price": 92.57,
     "ts": 1797590551
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797597717
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797597717
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797597717
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797597717
+  },
+  "ASIN_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797597718
+  },
+  "PROD_B07MJM1LVJ": {
+    "price": 103.32,
+    "ts": 1797597718
+  },
+  "IMG_41LOGjWd+YL": {
+    "price": 103.32,
+    "ts": 1797597718
+  },
+  "TITLE_veet hair removal cold wax s": {
+    "price": 103.32,
+    "ts": 1797597718
   }
 }
