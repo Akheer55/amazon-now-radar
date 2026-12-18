@@ -3,30 +3,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2578,
-    "sent": 4,
+    "items": 2589,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50327125194",
-    "stats_written_at": 1797608607,
+    "run_id": "50332845675",
+    "stats_written_at": 1797610429,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B08WJNQFVH": {
-    "price": 28.68,
-    "ts": 1797003152
-  },
-  "PROD_B08WJNQFVH": {
-    "price": 28.68,
-    "ts": 1797003152
-  },
-  "IMG_41C2JM970kL": {
-    "price": 28.68,
-    "ts": 1797003152
-  },
-  "TITLE_speed liquid drain cleaner 1": {
-    "price": 28.68,
-    "ts": 1797003152
   },
   "ASIN_B0HH934FF1": {
     "price": 23.1,
@@ -638,35 +622,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797608236
+    "ts": 1797610050
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797608236
+    "ts": 1797610050
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797608236
+    "ts": 1797610050
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797608236
+    "ts": 1797610050
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797608240
+    "ts": 1797610051
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797608240
+    "ts": 1797610051
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797608240
+    "ts": 1797610051
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797608240
+    "ts": 1797610051
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
