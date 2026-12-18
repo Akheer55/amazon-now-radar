@@ -1,37 +1,69 @@
 {
- "ts": 1797606832,
+ "ts": 1797608607,
  "receipts": [
   {
-   "ts": 1797606448,
+   "ts": 1797608236,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2644
+   "message_id": 2664
   },
   {
-   "ts": 1797606448,
+   "ts": 1797608236,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26427
+   "message_id": 26451
   },
   {
-   "ts": 1797606450,
+   "ts": 1797608238,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Source Lemon\n💰 31 جنيه بدل 59\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64JQLM9",
+   "photo": true,
+   "message_id": 2665
+  },
+  {
+   "ts": 1797608238,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 47% في أمازون ناو\n📦 Fresh Source Lemon\n💰 31 جنيه بدل 59\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0G64JQLM9",
+   "photo": true,
+   "message_id": 26452
+  },
+  {
+   "ts": 1797608239,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 2645
+   "message_id": 2666
   },
   {
-   "ts": 1797606453,
+   "ts": 1797608240,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26428
+   "message_id": 26453
+  },
+  {
+   "ts": 1797608387,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Mafaza Whole Chicken\n💰 171 جنيه بدل 262\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9M58T",
+   "photo": true,
+   "message_id": 2671
+  },
+  {
+   "ts": 1797608389,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Mafaza Whole Chicken\n💰 171 جنيه بدل 262\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWC9M58T",
+   "photo": true,
+   "message_id": 26458
   }
  ]
 }

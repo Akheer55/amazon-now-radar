@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2587,
-    "sent": 2,
+    "items": 2578,
+    "sent": 4,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50321388668",
-    "stats_written_at": 1797606832,
+    "run_id": "50327125194",
+    "stats_written_at": 1797608607,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -638,35 +638,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797606448
+    "ts": 1797608236
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797606448
+    "ts": 1797608236
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797606448
+    "ts": 1797608236
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797606448
+    "ts": 1797608236
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797606453
+    "ts": 1797608240
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797606453
+    "ts": 1797608240
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797606453
+    "ts": 1797608240
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797606453
+    "ts": 1797608240
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -763,5 +763,37 @@
   "TITLE_veet hair removal cold wax s": {
     "price": 103.32,
     "ts": 1797598934
+  },
+  "ASIN_B0G64JQLM9": {
+    "price": 31,
+    "ts": 1797608238
+  },
+  "PROD_B0G64JQLM9": {
+    "price": 31,
+    "ts": 1797608238
+  },
+  "IMG_41PhTFYv-WL": {
+    "price": 31,
+    "ts": 1797608238
+  },
+  "TITLE_fresh source lemon": {
+    "price": 31,
+    "ts": 1797608238
+  },
+  "ASIN_B0FWC9M58T": {
+    "price": 171,
+    "ts": 1797608389
+  },
+  "PROD_B0FWC9M58T": {
+    "price": 171,
+    "ts": 1797608389
+  },
+  "IMG_51ASIJr++jL": {
+    "price": 171,
+    "ts": 1797608389
+  },
+  "TITLE_mafaza whole chicken": {
+    "price": 171,
+    "ts": 1797608389
   }
 }
