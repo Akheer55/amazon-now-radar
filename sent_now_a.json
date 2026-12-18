@@ -351,19 +351,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797603324
+    "ts": 1797604092
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797603324
+    "ts": 1797604092
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797603324
+    "ts": 1797604092
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797603324
+    "ts": 1797604092
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -588,5 +588,21 @@
   "TITLE_tuc original salt biscuit 30": {
     "price": 62,
     "ts": 1797603769
+  },
+  "ASIN_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797604005
+  },
+  "PROD_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797604005
+  },
+  "IMG_314hYSi+T4L": {
+    "price": 186.99,
+    "ts": 1797604005
+  },
+  "TITLE_tresemmé botanix conditioner": {
+    "price": 186.99,
+    "ts": 1797604005
   }
 }
