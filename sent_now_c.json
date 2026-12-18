@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -11,22 +12,6 @@
     "stats_written_at": 1797609097,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "PROD_B0HH934FF1": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "IMG_31g3y28vZPL": {
-    "price": 23.1,
-    "ts": 1797005335
-  },
-  "TITLE_diva mini foaming hand wash ": {
-    "price": 23.1,
-    "ts": 1797005335
   },
   "ASIN_B0BH53YFC9": {
     "price": 358.83,
@@ -571,5 +556,37 @@
   "TITLE_mafaza texas marinated wing ": {
     "price": 84,
     "ts": 1797608555
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797610956
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797610956
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797610956
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797610956
+  },
+  "ASIN_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797610957
+  },
+  "PROD_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797610957
+  },
+  "IMG_41ZdeXO0A2L": {
+    "price": 24.21,
+    "ts": 1797610957
+  },
+  "TITLE_xingzhe metal hair band blac": {
+    "price": 24.21,
+    "ts": 1797610957
   }
 }
