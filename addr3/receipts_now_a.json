@@ -1,37 +1,21 @@
 {
- "ts": 1797596339,
+ "ts": 1797598103,
  "receipts": [
   {
-   "ts": 1797596039,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 ILLUVA Skin and Eyebrow Peeling Tool, Dermapline Facial Shaver with Precision Cover for Women and Men, Pack of 6\n💰 46.7 جنيه بدل 80\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VRSTQ7Z",
-   "photo": true,
-   "message_id": 2549
-  },
-  {
-   "ts": 1797596039,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 42% في أمازون ناو\n📦 ILLUVA Skin and Eyebrow Peeling Tool, Dermapline Facial Shaver with Precision Cover for Women and Men, Pack of 6\n💰 46.7 جنيه بدل 80\n🏷 القسم: الجمال والعناية الشخصية\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B07VRSTQ7Z",
-   "photo": true,
-   "message_id": 26311
-  },
-  {
-   "ts": 1797596124,
+   "ts": 1797597893,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2550
+   "message_id": 2568
   },
   {
-   "ts": 1797596124,
+   "ts": 1797597893,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26314
+   "message_id": 26335
   }
  ]
 }
