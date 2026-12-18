@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2523,
-    "sent": 4,
+    "items": 2576,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50297181700",
-    "stats_written_at": 1797598405,
+    "run_id": "50295560245",
+    "stats_written_at": 1797597832,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B08WJNQFVH": {
     "price": 28.68,
@@ -655,35 +654,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797599230
+    "ts": 1797599267
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797599230
+    "ts": 1797599267
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797599230
+    "ts": 1797599267
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797599230
+    "ts": 1797599267
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797599232
+    "ts": 1797599269
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797599232
+    "ts": 1797599269
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797599232
+    "ts": 1797599269
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797599232
+    "ts": 1797599269
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -751,34 +750,34 @@
   },
   "ASIN_B01BUEK1OE": {
     "price": 15,
-    "ts": 1797597717
+    "ts": 1797598931
   },
   "PROD_B01BUEK1OE": {
     "price": 15,
-    "ts": 1797597717
+    "ts": 1797598931
   },
   "IMG_418NU1Gl1WL": {
     "price": 15,
-    "ts": 1797597717
+    "ts": 1797598931
   },
   "TITLE_mafa iceberg 1 pc": {
     "price": 15,
-    "ts": 1797597717
+    "ts": 1797598931
   },
   "ASIN_B07MJM1LVJ": {
     "price": 103.32,
-    "ts": 1797597718
+    "ts": 1797598934
   },
   "PROD_B07MJM1LVJ": {
     "price": 103.32,
-    "ts": 1797597718
+    "ts": 1797598934
   },
   "IMG_41LOGjWd+YL": {
     "price": 103.32,
-    "ts": 1797597718
+    "ts": 1797598934
   },
   "TITLE_veet hair removal cold wax s": {
     "price": 103.32,
-    "ts": 1797597718
+    "ts": 1797598934
   }
 }
