@@ -350,19 +350,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597893
+    "ts": 1797599687
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597893
+    "ts": 1797599687
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797597893
+    "ts": 1797599687
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797597893
+    "ts": 1797599687
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -555,5 +555,21 @@
   "TITLE_cooks custard": {
     "price": 40,
     "ts": 1797599518
+  },
+  "ASIN_B0DYZYRQRW": {
+    "price": 43.98,
+    "ts": 1797599607
+  },
+  "PROD_B0DYZYRQRW": {
+    "price": 43.98,
+    "ts": 1797599607
+  },
+  "IMG_210lIaPkCkL": {
+    "price": 43.98,
+    "ts": 1797599607
+  },
+  "TITLE_bobana whitening milk mask f": {
+    "price": 43.98,
+    "ts": 1797599607
   }
 }
