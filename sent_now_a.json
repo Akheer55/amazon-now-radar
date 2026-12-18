@@ -45,38 +45,6 @@
     "price": 15.75,
     "ts": 1796987863
   },
-  "ASIN_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928050
-  },
-  "PROD_B0BHZPTPY2": {
-    "price": 18.71,
-    "ts": 1796928050
-  },
-  "IMG_41iSLxMeJGL": {
-    "price": 18.71,
-    "ts": 1796928050
-  },
-  "TITLE_corona dark chocolate bar": {
-    "price": 18.71,
-    "ts": 1796928050
-  },
-  "ASIN_B0BVBVV1SW": {
-    "price": 14.75,
-    "ts": 1796960798
-  },
-  "PROD_B0BVBVV1SW": {
-    "price": 14.75,
-    "ts": 1796960798
-  },
-  "IMG_51j2bGuw5OL": {
-    "price": 14.75,
-    "ts": 1796960798
-  },
-  "TITLE_knorr shish tawook mix pack ": {
-    "price": 14.75,
-    "ts": 1796960798
-  },
   "ASIN_B08WJKLXG7": {
     "price": 40,
     "ts": 1796992953
@@ -604,5 +572,21 @@
   "TITLE_tchibo gold selection coffee": {
     "price": 231,
     "ts": 1797531246
+  },
+  "ASIN_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797588202
+  },
+  "PROD_B0FWCY94ZV": {
+    "price": 32.5,
+    "ts": 1797588202
+  },
+  "IMG_21H+4dcqyyL": {
+    "price": 32.5,
+    "ts": 1797588202
+  },
+  "TITLE_fresh roots tomatoes": {
+    "price": 32.5,
+    "ts": 1797588202
   }
 }
