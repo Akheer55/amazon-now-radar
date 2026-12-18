@@ -515,19 +515,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797598107
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797598107
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797598107
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797597508
+    "ts": 1797598107
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -608,5 +608,21 @@
   "TITLE_cooks custard": {
     "price": 40,
     "ts": 1797597918
+  },
+  "ASIN_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "PROD_B07VRSTQ7Z": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "IMG_41C6bUF6C9L": {
+    "price": 46.7,
+    "ts": 1797598018
+  },
+  "TITLE_illuva skin and eyebrow peel": {
+    "price": 46.7,
+    "ts": 1797598018
   }
 }
