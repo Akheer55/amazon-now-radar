@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
@@ -571,5 +572,53 @@
   "TITLE_bobana whitening milk mask f": {
     "price": 43.98,
     "ts": 1797599607
+  },
+  "ASIN_B09KV4Z9VK": {
+    "price": 62,
+    "ts": 1797600176
+  },
+  "PROD_B09KV4Z9VK": {
+    "price": 62,
+    "ts": 1797600176
+  },
+  "IMG_510JuG4T8HL": {
+    "price": 62,
+    "ts": 1797600176
+  },
+  "TITLE_tuc original salt biscuit 30": {
+    "price": 62,
+    "ts": 1797600176
+  },
+  "ASIN_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797600234
+  },
+  "PROD_B0BKL3LND8": {
+    "price": 19.99,
+    "ts": 1797600234
+  },
+  "IMG_41mSma8Xp0L": {
+    "price": 19.99,
+    "ts": 1797600234
+  },
+  "TITLE_cadbury dairy milk oreo choc": {
+    "price": 19.99,
+    "ts": 1797600234
+  },
+  "ASIN_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797600235
+  },
+  "PROD_B0F4MYXBBW": {
+    "price": 99.99,
+    "ts": 1797600235
+  },
+  "IMG_51JWMJ6zZmL": {
+    "price": 99.99,
+    "ts": 1797600235
+  },
+  "TITLE_cadbury minis chocolate bars": {
+    "price": 99.99,
+    "ts": 1797600235
   }
 }
