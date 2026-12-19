@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -667,5 +668,37 @@
   "TITLE_cadbury selections gifting b": {
     "price": 89.99,
     "ts": 1797643022
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797646921
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797646921
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797646921
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797646921
+  },
+  "ASIN_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797646922
+  },
+  "PROD_B07VFYM5B5": {
+    "price": 24.21,
+    "ts": 1797646922
+  },
+  "IMG_41ZdeXO0A2L": {
+    "price": 24.21,
+    "ts": 1797646922
+  },
+  "TITLE_xingzhe metal hair band blac": {
+    "price": 24.21,
+    "ts": 1797646922
   }
 }
