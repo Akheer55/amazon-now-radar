@@ -1,21 +1,37 @@
 {
- "ts": 1797646690,
+ "ts": 1797648506,
  "receipts": [
   {
-   "ts": 1797646478,
+   "ts": 1797648294,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 71% في أمازون ناو 🔁\n📦 Cadbury 3-in-1 Hot Chocolate Powder Beverage Sachet (30g) pack of 10\n💰 35 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B085XN787M",
+   "photo": true,
+   "message_id": 3022
+  },
+  {
+   "ts": 1797648294,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 71% في أمازون ناو 🔁\n📦 Cadbury 3-in-1 Hot Chocolate Powder Beverage Sachet (30g) pack of 10\n💰 35 جنيه بدل 120\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B085XN787M",
+   "photo": true,
+   "message_id": 26883
+  },
+  {
+   "ts": 1797648295,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3002
+   "message_id": 3023
   },
   {
-   "ts": 1797646479,
+   "ts": 1797648295,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26860
+   "message_id": 26884
   }
  ]
 }

@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2157,
-    "sent": 1,
-    "max_disc": 68,
+    "items": 2167,
+    "sent": 2,
+    "max_disc": 71,
     "session_healthy": true,
-    "run_id": "50429548020",
-    "stats_written_at": 1797646690,
+    "run_id": "50432681996",
+    "stats_written_at": 1797648506,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -334,19 +334,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646479
+    "ts": 1797648295
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646479
+    "ts": 1797648295
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646479
+    "ts": 1797648295
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797646479
+    "ts": 1797648295
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -667,5 +667,21 @@
   "TITLE_cadbury selections gifting b": {
     "price": 89.99,
     "ts": 1797642658
+  },
+  "ASIN_B085XN787M": {
+    "price": 35,
+    "ts": 1797648294
+  },
+  "PROD_B085XN787M": {
+    "price": 35,
+    "ts": 1797648294
+  },
+  "IMG_41sWCSwhF3L": {
+    "price": 35,
+    "ts": 1797648294
+  },
+  "TITLE_cadbury 3 in 1 hot chocolate": {
+    "price": 35,
+    "ts": 1797648294
   }
 }
