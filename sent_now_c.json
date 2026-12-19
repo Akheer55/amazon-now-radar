@@ -716,5 +716,53 @@
   "TITLE_mafaza whole chicken": {
     "price": 171,
     "ts": 1797608389
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644986
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644986
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1797644986
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1797644986
+  },
+  "ASIN_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797645012
+  },
+  "PROD_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797645012
+  },
+  "IMG_41ou-xwKvWL": {
+    "price": 14.99,
+    "ts": 1797645012
+  },
+  "TITLE_cadbury dairy milk bubbly st": {
+    "price": 14.99,
+    "ts": 1797645012
+  },
+  "ASIN_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797645013
+  },
+  "PROD_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797645013
+  },
+  "IMG_41tSelSxbCL": {
+    "price": 9.99,
+    "ts": 1797645013
+  },
+  "TITLE_moro peanuts nougat bar coat": {
+    "price": 9.99,
+    "ts": 1797645013
   }
 }
