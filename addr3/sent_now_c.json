@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2561,
-    "sent": 6,
+    "items": 2564,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50419350580",
-    "stats_written_at": 1797641472,
+    "run_id": "50422974038",
+    "stats_written_at": 1797643216,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -190,19 +190,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797641090
+    "ts": 1797642837
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797641090
+    "ts": 1797642837
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797641090
+    "ts": 1797642837
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797641090
+    "ts": 1797642837
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -651,5 +651,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1797641275
+  },
+  "ASIN_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797643022
+  },
+  "PROD_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797643022
+  },
+  "IMG_41Z51iGqL-L": {
+    "price": 89.99,
+    "ts": 1797643022
+  },
+  "TITLE_cadbury selections gifting b": {
+    "price": 89.99,
+    "ts": 1797643022
   }
 }
