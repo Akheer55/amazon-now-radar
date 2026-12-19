@@ -159,19 +159,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797678902
+    "ts": 1797679652
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797678902
+    "ts": 1797679652
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797678902
+    "ts": 1797679652
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797678902
+    "ts": 1797679652
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -732,5 +732,21 @@
   "TITLE_pico black seed honey": {
     "price": 82.5,
     "ts": 1797679409
+  },
+  "ASIN_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1797679650
+  },
+  "PROD_B0G3V8FMSD": {
+    "price": 15,
+    "ts": 1797679650
+  },
+  "IMG_21fY2ln+sSL": {
+    "price": 15,
+    "ts": 1797679650
+  },
+  "TITLE_fresh pick iceberg lettuce": {
+    "price": 15,
+    "ts": 1797679650
   }
 }
