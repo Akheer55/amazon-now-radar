@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2556,
+    "items": 2610,
     "sent": 3,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50444509232",
-    "stats_written_at": 1797656031,
+    "run_id": "50443582965",
+    "stats_written_at": 1797655399,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
@@ -559,35 +558,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797656864
+    "ts": 1797656889
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797656864
+    "ts": 1797656889
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797656864
+    "ts": 1797656889
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797656864
+    "ts": 1797656889
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797656866
+    "ts": 1797656891
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797656866
+    "ts": 1797656891
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797656866
+    "ts": 1797656891
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797656866
+    "ts": 1797656891
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -871,18 +870,18 @@
   },
   "ASIN_B0D429542W": {
     "price": 26,
-    "ts": 1797655903
+    "ts": 1797655264
   },
   "PROD_B0D429542W": {
     "price": 26,
-    "ts": 1797655903
+    "ts": 1797655264
   },
   "IMG_31PwYjbvKwL": {
     "price": 26,
-    "ts": 1797655903
+    "ts": 1797655264
   },
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
-    "ts": 1797655903
+    "ts": 1797655264
   }
 }
