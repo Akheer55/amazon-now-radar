@@ -1,37 +1,85 @@
 {
- "ts": 1797642831,
+ "ts": 1797644673,
  "receipts": [
   {
-   "ts": 1797642456,
+   "ts": 1797644278,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2955
+   "message_id": 2975
   },
   {
-   "ts": 1797642457,
+   "ts": 1797644279,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26806
+   "message_id": 26829
   },
   {
-   "ts": 1797642457,
+   "ts": 1797644280,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 2956
+   "message_id": 2976
   },
   {
-   "ts": 1797642458,
+   "ts": 1797644280,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26807
+   "message_id": 26830
+  },
+  {
+   "ts": 1797644441,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "photo": true,
+   "message_id": 2978
+  },
+  {
+   "ts": 1797644442,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: الدواجن واللحوم والأسماك\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "photo": true,
+   "message_id": 26832
+  },
+  {
+   "ts": 1797644468,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 2979
+  },
+  {
+   "ts": 1797644468,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 26833
+  },
+  {
+   "ts": 1797644469,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Moro Peanuts - Nougat bar coated with caramel & peanuts (35g)\n💰 9.99 جنيه بدل 20\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GSZNMQKG",
+   "photo": true,
+   "message_id": 2980
+  },
+  {
+   "ts": 1797644470,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Moro Peanuts - Nougat bar coated with caramel & peanuts (35g)\n💰 9.99 جنيه بدل 20\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GSZNMQKG",
+   "photo": true,
+   "message_id": 26834
   }
  ]
 }

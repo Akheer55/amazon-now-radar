@@ -4,29 +4,13 @@
     "cats_done": 16,
     "cats_total": 16,
     "items": 2594,
-    "sent": 2,
+    "sent": 5,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50422120405",
-    "stats_written_at": 1797642831,
+    "run_id": "50425600938",
+    "stats_written_at": 1797644673,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B09NW4H146": {
-    "price": 169.05,
-    "ts": 1797037326
-  },
-  "PROD_B09NW4H146": {
-    "price": 169.05,
-    "ts": 1797037326
-  },
-  "IMG_41Aod6jWXSL": {
-    "price": 169.05,
-    "ts": 1797037326
-  },
-  "TITLE_entemah french press coffee ": {
-    "price": 169.05,
-    "ts": 1797037326
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
@@ -574,35 +558,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797642457
+    "ts": 1797644279
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797642457
+    "ts": 1797644279
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797642457
+    "ts": 1797644279
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797642457
+    "ts": 1797644279
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797642458
+    "ts": 1797644280
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797642458
+    "ts": 1797644280
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797642458
+    "ts": 1797644280
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797642458
+    "ts": 1797644280
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -731,5 +715,53 @@
   "TITLE_mafaza whole chicken": {
     "price": 171,
     "ts": 1797608389
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "ASIN_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797644468
+  },
+  "PROD_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797644468
+  },
+  "IMG_41ou-xwKvWL": {
+    "price": 14.99,
+    "ts": 1797644468
+  },
+  "TITLE_cadbury dairy milk bubbly st": {
+    "price": 14.99,
+    "ts": 1797644468
+  },
+  "ASIN_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797644470
+  },
+  "PROD_B0GSZNMQKG": {
+    "price": 9.99,
+    "ts": 1797644470
+  },
+  "IMG_41tSelSxbCL": {
+    "price": 9.99,
+    "ts": 1797644470
+  },
+  "TITLE_moro peanuts nougat bar coat": {
+    "price": 9.99,
+    "ts": 1797644470
   }
 }
