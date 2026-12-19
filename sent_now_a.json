@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
@@ -286,19 +287,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797675352
+    "ts": 1797676095
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797675352
+    "ts": 1797676095
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797675352
+    "ts": 1797676095
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797675352
+    "ts": 1797676095
   },
   "ASIN_B093G5FLP8": {
     "price": 25,
@@ -651,5 +652,37 @@
   "TITLE_agrovate chinese garlic": {
     "price": 36.25,
     "ts": 1797655375
+  },
+  "ASIN_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797676009
+  },
+  "PROD_B088MQTLGX": {
+    "price": 186.99,
+    "ts": 1797676009
+  },
+  "IMG_314hYSi+T4L": {
+    "price": 186.99,
+    "ts": 1797676009
+  },
+  "TITLE_tresemmé botanix conditioner": {
+    "price": 186.99,
+    "ts": 1797676009
+  },
+  "ASIN_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1797676010
+  },
+  "PROD_B08WJMSZYJ": {
+    "price": 50.91,
+    "ts": 1797676010
+  },
+  "IMG_3190gFAuqML": {
+    "price": 50.91,
+    "ts": 1797676010
+  },
+  "TITLE_bobana natural mud mask 400 ": {
+    "price": 50.91,
+    "ts": 1797676010
   }
 }
