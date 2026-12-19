@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2113,
-    "sent": 1,
+    "items": 2112,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50443582965",
-    "stats_written_at": 1797655320,
+    "run_id": "50446325952",
+    "stats_written_at": 1797657127,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -482,19 +482,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797656912
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797656912
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797656912
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797656912
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -655,5 +655,21 @@
   "TITLE_cadbury selections gifting b": {
     "price": 89.99,
     "ts": 1797647657
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1797656911
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1797656911
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1797656911
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1797656911
   }
 }
