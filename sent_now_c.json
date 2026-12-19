@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2534,
+    "items": 2594,
     "sent": 5,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50426706916",
-    "stats_written_at": 1797645200,
+    "run_id": "50425600938",
+    "stats_written_at": 1797644673,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
@@ -559,19 +558,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646083
+    "ts": 1797646082
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646083
+    "ts": 1797646082
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646083
+    "ts": 1797646082
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797646083
+    "ts": 1797644279
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
@@ -587,7 +586,7 @@
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1797644280
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -719,50 +718,74 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 155,
-    "ts": 1797644986
+    "ts": 1797644442
   },
   "PROD_B0FWCD6MVF": {
     "price": 155,
-    "ts": 1797644986
+    "ts": 1797644442
   },
   "IMG_41YCpVjmXwL": {
     "price": 155,
-    "ts": 1797644986
+    "ts": 1797644442
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
-    "ts": 1797644986
+    "ts": 1797644442
   },
   "ASIN_B0GFNTZCKZ": {
     "price": 14.99,
-    "ts": 1797645012
+    "ts": 1797644468
   },
   "PROD_B0GFNTZCKZ": {
     "price": 14.99,
-    "ts": 1797645012
+    "ts": 1797644468
   },
   "IMG_41ou-xwKvWL": {
     "price": 14.99,
-    "ts": 1797645012
+    "ts": 1797644468
   },
   "TITLE_cadbury dairy milk bubbly st": {
     "price": 14.99,
-    "ts": 1797645012
+    "ts": 1797644468
   },
   "ASIN_B0GSZNMQKG": {
     "price": 9.99,
-    "ts": 1797645013
+    "ts": 1797644470
   },
   "PROD_B0GSZNMQKG": {
     "price": 9.99,
-    "ts": 1797645013
+    "ts": 1797644470
   },
   "IMG_41tSelSxbCL": {
     "price": 9.99,
-    "ts": 1797645013
+    "ts": 1797644470
   },
   "TITLE_moro peanuts nougat bar coat": {
     "price": 9.99,
-    "ts": 1797645013
+    "ts": 1797644470
+  },
+  "ASIN_B08WJPYF9B": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "PROD_B08WJPYF9B": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "IMG_31taqcyy3BL": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "TITLE_معطر جو سبرايز برائحة الرومب": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "TITLE_ليمون اجروفيت 250 جرام، مصر": {
+    "price": 13.5,
+    "ts": 1797646082
+  },
+  "TITLE_فلفل احمر حار من اجروفيت 250": {
+    "price": 17.75,
+    "ts": 1797646084
   }
 }
