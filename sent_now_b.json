@@ -4,30 +4,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1967,
+    "items": 1975,
     "sent": 0,
     "max_disc": 57,
     "session_healthy": true,
-    "run_id": "50414633797",
-    "stats_written_at": 1797639086,
+    "run_id": "50417220589",
+    "stats_written_at": 1797640272,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
-  },
-  "ASIN_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1797034367
-  },
-  "PROD_B007BFB27W": {
-    "price": 47.24,
-    "ts": 1797034367
-  },
-  "IMG_51sFl7baSnL": {
-    "price": 47.24,
-    "ts": 1797034367
-  },
-  "TITLE_كيس حلوى جيلي جولد بير من ها": {
-    "price": 47.24,
-    "ts": 1797034367
   },
   "ASIN_B0BH53YFC9": {
     "price": 358.83,
