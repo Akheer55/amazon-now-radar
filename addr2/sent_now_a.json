@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2099,
+    "items": 2107,
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50428783042",
-    "stats_written_at": 1797646334,
+    "run_id": "50431963921",
+    "stats_written_at": 1797648154,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -482,19 +482,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797647933
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797647933
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797647933
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797647933
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -639,5 +639,21 @@
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
     "ts": 1797645935
+  },
+  "ASIN_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797647657
+  },
+  "PROD_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797647657
+  },
+  "IMG_41Z51iGqL-L": {
+    "price": 89.99,
+    "ts": 1797647657
+  },
+  "TITLE_cadbury selections gifting b": {
+    "price": 89.99,
+    "ts": 1797647657
   }
 }

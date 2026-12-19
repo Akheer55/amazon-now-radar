@@ -1,37 +1,37 @@
 {
- "ts": 1797646334,
+ "ts": 1797648154,
  "receipts": [
   {
-   "ts": 1797645935,
+   "ts": 1797647656,
    "status": 200,
    "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
    "photo": true,
-   "message_id": 2992
+   "message_id": 3015
   },
   {
-   "ts": 1797645935,
+   "ts": 1797647657,
    "status": 200,
    "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "caption": "🛒 خصم 40% في أمازون ناو\n📦 Cadbury Selections Gifting Box\n💰 89.99 جنيه بدل 150\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GDMHXQ5P",
    "photo": true,
-   "message_id": 26849
+   "message_id": 26876
   },
   {
-   "ts": 1797646121,
+   "ts": 1797647932,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2998
+   "message_id": 3018
   },
   {
-   "ts": 1797646121,
+   "ts": 1797647933,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26855
+   "message_id": 26879
   }
  ]
 }
