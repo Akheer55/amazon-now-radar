@@ -1,17 +1,16 @@
 {
-  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2542,
+    "items": 2608,
     "sent": 3,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50460968932",
-    "stats_written_at": 1797666845,
+    "run_id": "50460071189",
+    "stats_written_at": 1797666259,
     "stats_source": "bot",
-    "area": "ALEXANDRIA"
+    "area": "CAIRO_OR_GIZA"
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -543,35 +542,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797667681
+    "ts": 1797667707
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797667681
+    "ts": 1797667707
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797667681
+    "ts": 1797667707
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797667681
+    "ts": 1797667707
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797667682
+    "ts": 1797667709
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797667682
+    "ts": 1797667709
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797667682
+    "ts": 1797667709
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797667682
+    "ts": 1797667709
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -871,18 +870,18 @@
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
-    "ts": 1797666546
+    "ts": 1797665951
   },
   "PROD_B0947518XC": {
     "price": 153.3,
-    "ts": 1797666546
+    "ts": 1797665951
   },
   "IMG_41EKqjNoH1L": {
     "price": 153.3,
-    "ts": 1797666546
+    "ts": 1797665951
   },
   "TITLE_extra hygiene wet wipes fres": {
     "price": 153.3,
-    "ts": 1797666546
+    "ts": 1797665951
   }
 }
