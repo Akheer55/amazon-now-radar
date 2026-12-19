@@ -3,30 +3,14 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2582,
-    "sent": 3,
-    "max_disc": 71,
+    "items": 2569,
+    "sent": 1,
+    "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50432681996",
-    "stats_written_at": 1797648668,
+    "run_id": "50435636284",
+    "stats_written_at": 1797650405,
     "stats_source": "bot",
     "area": "الجيزة"
-  },
-  "ASIN_B0BH53YFC9": {
-    "price": 358.83,
-    "ts": 1797043697
-  },
-  "PROD_B0BH53YFC9": {
-    "price": 358.83,
-    "ts": 1797043697
-  },
-  "IMG_51iCfxxZ1PL": {
-    "price": 358.83,
-    "ts": 1797043697
-  },
-  "TITLE_fine baby diapers size 2 sma": {
-    "price": 358.83,
-    "ts": 1797043697
   },
   "ASIN_B0947518XC": {
     "price": 153.3,
@@ -190,19 +174,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797648286
+    "ts": 1797650040
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797648286
+    "ts": 1797650040
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797648286
+    "ts": 1797650040
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797648286
+    "ts": 1797650040
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,

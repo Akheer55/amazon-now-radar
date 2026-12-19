@@ -1,53 +1,21 @@
 {
- "ts": 1797648668,
+ "ts": 1797650405,
  "receipts": [
   {
-   "ts": 1797648207,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lipton Yellow Label Black Teabag\n💰 78.7 جنيه بدل 138.18\n🏷 القسم: القهوة والشاي\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0854HDBYB",
-   "photo": true,
-   "message_id": 3020
-  },
-  {
-   "ts": 1797648208,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lipton Yellow Label Black Teabag\n💰 78.7 جنيه بدل 138.18\n🏷 القسم: القهوة والشاي\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0854HDBYB",
-   "photo": true,
-   "message_id": 26881
-  },
-  {
-   "ts": 1797648285,
+   "ts": 1797650040,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3021
+   "message_id": 3037
   },
   {
-   "ts": 1797648286,
+   "ts": 1797650040,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26882
-  },
-  {
-   "ts": 1797648467,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 71% في أمازون ناو 🔁\n📦 Cadbury 3-in-1 Hot Chocolate Powder Beverage Sachet (30g) pack of 10\n💰 35 جنيه بدل 120\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B085XN787M",
-   "photo": true,
-   "message_id": 3027
-  },
-  {
-   "ts": 1797648468,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 71% في أمازون ناو 🔁\n📦 Cadbury 3-in-1 Hot Chocolate Powder Beverage Sachet (30g) pack of 10\n💰 35 جنيه بدل 120\n🏷 القسم: بحث ناو: Cadbury\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B085XN787M",
-   "photo": true,
-   "message_id": 26889
+   "message_id": 26902
   }
  ]
 }
