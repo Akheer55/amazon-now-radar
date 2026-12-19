@@ -715,5 +715,21 @@
   "TITLE_mafaza whole chicken": {
     "price": 171,
     "ts": 1797608389
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1797644442
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1797644442
   }
 }
