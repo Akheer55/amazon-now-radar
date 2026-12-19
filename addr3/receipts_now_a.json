@@ -1,21 +1,101 @@
 {
- "ts": 1797639487,
+ "ts": 1797641350,
  "receipts": [
   {
-   "ts": 1797639277,
+   "ts": 1797640798,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 2935
+  },
+  {
+   "ts": 1797640799,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Cadbury Dairy Milk Oreo Chocolate\n💰 79.99 جنيه بدل 140\n🏷 القسم: الكوكيز والبسكويت (Cookies & Biscuits)\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B08LM9Y1PX",
+   "photo": true,
+   "message_id": 26783
+  },
+  {
+   "ts": 1797640861,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 2936
+  },
+  {
+   "ts": 1797640862,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Minis Chocolate Bars\n💰 99.99 جنيه بدل 200\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0F4MYXBBW",
+   "photo": true,
+   "message_id": 26784
+  },
+  {
+   "ts": 1797640947,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "photo": true,
+   "message_id": 2937
+  },
+  {
+   "ts": 1797640947,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Mafaza Beef Frankfurters\n💰 155 جنيه بدل 270\n🏷 القسم: خزين المطبخ والبقالة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCD6MVF",
+   "photo": true,
+   "message_id": 26785
+  },
+  {
+   "ts": 1797641130,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2923
+   "message_id": 2942
   },
   {
-   "ts": 1797639277,
+   "ts": 1797641131,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26769
+   "message_id": 26790
+  },
+  {
+   "ts": 1797641293,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 2951
+  },
+  {
+   "ts": 1797641293,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 45% في أمازون ناو\n📦 Cadbury Chocolate Bar\n💰 54.99 جنيه بدل 100\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B083PGNGWB",
+   "photo": true,
+   "message_id": 26799
+  },
+  {
+   "ts": 1797641294,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 2952
+  },
+  {
+   "ts": 1797641294,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: بحث ناو: Oreo\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 26800
   }
  ]
 }
