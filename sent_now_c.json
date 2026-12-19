@@ -867,5 +867,21 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1797655264
+  },
+  "ASIN_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "PROD_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "IMG_41EKqjNoH1L": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "TITLE_extra hygiene wet wipes fres": {
+    "price": 153.3,
+    "ts": 1797665951
   }
 }
