@@ -684,5 +684,21 @@
   "TITLE_bobana natural mud mask 400 ": {
     "price": 50.91,
     "ts": 1797672400
+  },
+  "ASIN_B00EOLEXD6": {
+    "price": 115.49,
+    "ts": 1797672520
+  },
+  "PROD_B00EOLEXD6": {
+    "price": 115.49,
+    "ts": 1797672520
+  },
+  "IMG_41oTzxSZTdL": {
+    "price": 115.49,
+    "ts": 1797672520
+  },
+  "TITLE_chupa chups milky lollipops": {
+    "price": 115.49,
+    "ts": 1797672520
   }
 }
