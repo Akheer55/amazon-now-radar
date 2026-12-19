@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2091,
-    "sent": 2,
+    "items": 2095,
+    "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50425600938",
-    "stats_written_at": 1797644496,
+    "run_id": "50428774065",
+    "stats_written_at": 1797646297,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08WJNHK5T": {
     "price": 11.25,
@@ -482,19 +483,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797646089
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797646089
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797646089
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797646121
+    "ts": 1797646089
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -626,18 +627,34 @@
   },
   "ASIN_B0FWCD6MVF": {
     "price": 155,
-    "ts": 1797645935
+    "ts": 1797644747
   },
   "PROD_B0FWCD6MVF": {
     "price": 155,
-    "ts": 1797645935
+    "ts": 1797644747
   },
   "IMG_41YCpVjmXwL": {
     "price": 155,
-    "ts": 1797645935
+    "ts": 1797644747
   },
   "TITLE_mafaza beef frankfurters": {
     "price": 155,
-    "ts": 1797645935
+    "ts": 1797644747
+  },
+  "ASIN_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797644748
+  },
+  "PROD_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797644748
+  },
+  "IMG_41vA-NQhq3L": {
+    "price": 18.8,
+    "ts": 1797644748
+  },
+  "TITLE_norica coriander powder": {
+    "price": 18.8,
+    "ts": 1797644748
   }
 }
