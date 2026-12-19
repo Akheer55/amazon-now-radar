@@ -619,5 +619,21 @@
   "TITLE_cadbury minis chocolate bars": {
     "price": 99.99,
     "ts": 1797640862
+  },
+  "ASIN_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797640947
+  },
+  "PROD_B0FWCD6MVF": {
+    "price": 155,
+    "ts": 1797640947
+  },
+  "IMG_41YCpVjmXwL": {
+    "price": 155,
+    "ts": 1797640947
+  },
+  "TITLE_mafaza beef frankfurters": {
+    "price": 155,
+    "ts": 1797640947
   }
 }
