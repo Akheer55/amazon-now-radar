@@ -1,4 +1,21 @@
 {
- "ts": 1797646713,
- "receipts": []
+ "ts": 1797648522,
+ "receipts": [
+  {
+   "ts": 1797648403,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lipton Yellow Label Black Teabag\n💰 78.7 جنيه بدل 138.18\n🏷 القسم: بحث ناو: Lipton\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0854HDBYB",
+   "photo": true,
+   "message_id": 3024
+  },
+  {
+   "ts": 1797648403,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 43% في أمازون ناو\n📦 Lipton Yellow Label Black Teabag\n💰 78.7 جنيه بدل 138.18\n🏷 القسم: بحث ناو: Lipton\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0854HDBYB",
+   "photo": true,
+   "message_id": 26886
+  }
+ ]
 }

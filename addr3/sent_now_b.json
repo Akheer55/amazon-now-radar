@@ -3,12 +3,12 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1988,
-    "sent": 0,
+    "items": 2008,
+    "sent": 1,
     "max_disc": 58,
     "session_healthy": true,
-    "run_id": "50429548020",
-    "stats_written_at": 1797646713,
+    "run_id": "50432681996",
+    "stats_written_at": 1797648522,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -267,5 +267,21 @@
   "TITLE_yopolis greek yoghurt": {
     "price": 22,
     "ts": 1797608362
+  },
+  "ASIN_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "PROD_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "IMG_41bIav5qYmL": {
+    "price": 78.7,
+    "ts": 1797648403
+  },
+  "TITLE_lipton yellow label black te": {
+    "price": 78.7,
+    "ts": 1797648403
   }
 }
