@@ -1,37 +1,53 @@
 {
- "ts": 1797650046,
+ "ts": 1797651812,
  "receipts": [
   {
-   "ts": 1797649666,
+   "ts": 1797651132,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165.39 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 3050
+  },
+  {
+   "ts": 1797651132,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 37% في أمازون ناو\n📦 Entemah French Press Coffee Maker, Coffee Press with Heat Resistant Thickened Borosilicate Glass, 12oz(350ml) French press pot\n💰 165.39 جنيه بدل 264\n🏷 القسم: عروض إضافية 2\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B09NW4H146",
+   "photo": true,
+   "message_id": 26917
+  },
+  {
+   "ts": 1797651441,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3033
+   "message_id": 3051
   },
   {
-   "ts": 1797649667,
+   "ts": 1797651442,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26897
+   "message_id": 26919
   },
   {
-   "ts": 1797649668,
+   "ts": 1797651442,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 3034
+   "message_id": 3052
   },
   {
-   "ts": 1797649668,
+   "ts": 1797651443,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26898
+   "message_id": 26920
   }
  ]
 }
