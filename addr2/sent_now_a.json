@@ -3,12 +3,12 @@
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2082,
-    "sent": 1,
+    "items": 2091,
+    "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50422120405",
-    "stats_written_at": 1797642688,
+    "run_id": "50425600938",
+    "stats_written_at": 1797644496,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -482,19 +482,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797642481
+    "ts": 1797644287
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797642481
+    "ts": 1797644287
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797642481
+    "ts": 1797644287
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797642481
+    "ts": 1797644287
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -607,5 +607,21 @@
   "TITLE_agrovate chinese garlic": {
     "price": 36.25,
     "ts": 1797618940
+  },
+  "ASIN_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797644034
+  },
+  "PROD_B0GFNTZCKZ": {
+    "price": 14.99,
+    "ts": 1797644034
+  },
+  "IMG_41ou-xwKvWL": {
+    "price": 14.99,
+    "ts": 1797644034
+  },
+  "TITLE_cadbury dairy milk bubbly st": {
+    "price": 14.99,
+    "ts": 1797644034
   }
 }

@@ -1,21 +1,37 @@
 {
- "ts": 1797642688,
+ "ts": 1797644496,
  "receipts": [
   {
-   "ts": 1797642480,
+   "ts": 1797644033,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 2974
+  },
+  {
+   "ts": 1797644034,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 50% في أمازون ناو\n📦 Cadbury Dairy Milk Bubbly Strawberry Chocolate Bar (27g)\n💰 14.99 جنيه بدل 30\n🏷 القسم: الشوكولاتة والحلويات\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0GFNTZCKZ",
+   "photo": true,
+   "message_id": 26828
+  },
+  {
+   "ts": 1797644287,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 2957
+   "message_id": 2977
   },
   {
-   "ts": 1797642481,
+   "ts": 1797644287,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26808
+   "message_id": 26831
   }
  ]
 }
