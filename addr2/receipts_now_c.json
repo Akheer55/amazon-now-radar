@@ -1,53 +1,37 @@
 {
- "ts": 1797655399,
+ "ts": 1797657276,
  "receipts": [
   {
-   "ts": 1797655033,
+   "ts": 1797656889,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3080
+   "message_id": 3095
   },
   {
-   "ts": 1797655033,
+   "ts": 1797656889,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26955
+   "message_id": 26973
   },
   {
-   "ts": 1797655034,
+   "ts": 1797656890,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 3081
+   "message_id": 3096
   },
   {
-   "ts": 1797655035,
+   "ts": 1797656891,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 26956
-  },
-  {
-   "ts": 1797655263,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: بحث ناو: Pepsi\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 3083
-  },
-  {
-   "ts": 1797655264,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: بحث ناو: Pepsi\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 26958
+   "message_id": 26974
   }
  ]
 }
