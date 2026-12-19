@@ -1,37 +1,21 @@
 {
- "ts": 1797657127,
+ "ts": 1797658907,
  "receipts": [
   {
-   "ts": 1797656910,
-   "status": 200,
-   "chat": "496",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 3098
-  },
-  {
-   "ts": 1797656911,
-   "status": 200,
-   "chat": "027",
-   "caption": "🛒 خصم 38% في أمازون ناو\n📦 Pepsi Fizz Soft Drink\n💰 26 جنيه بدل 41.99\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0D429542W",
-   "photo": true,
-   "message_id": 26976
-  },
-  {
-   "ts": 1797656911,
+   "ts": 1797658694,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3099
+   "message_id": 3115
   },
   {
-   "ts": 1797656912,
+   "ts": 1797658695,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: المشروبات والعصائر\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 26977
+   "message_id": 26997
   }
  ]
 }
