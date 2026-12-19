@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2565,
-    "sent": 1,
-    "max_disc": 68,
+    "items": 2582,
+    "sent": 3,
+    "max_disc": 71,
     "session_healthy": true,
-    "run_id": "50429548020",
-    "stats_written_at": 1797646861,
+    "run_id": "50432681996",
+    "stats_written_at": 1797648668,
     "stats_source": "bot",
     "area": "الجيزة"
   },
@@ -190,19 +190,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646482
+    "ts": 1797648286
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646482
+    "ts": 1797648286
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646482
+    "ts": 1797648286
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797646482
+    "ts": 1797648286
   },
   "ASIN_B0FWCTW563": {
     "price": 45.75,
@@ -667,5 +667,37 @@
   "TITLE_cadbury selections gifting b": {
     "price": 89.99,
     "ts": 1797643022
+  },
+  "ASIN_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648208
+  },
+  "PROD_B0854HDBYB": {
+    "price": 78.7,
+    "ts": 1797648208
+  },
+  "IMG_41bIav5qYmL": {
+    "price": 78.7,
+    "ts": 1797648208
+  },
+  "TITLE_lipton yellow label black te": {
+    "price": 78.7,
+    "ts": 1797648208
+  },
+  "ASIN_B085XN787M": {
+    "price": 35,
+    "ts": 1797648468
+  },
+  "PROD_B085XN787M": {
+    "price": 35,
+    "ts": 1797648468
+  },
+  "IMG_41sWCSwhF3L": {
+    "price": 35,
+    "ts": 1797648468
+  },
+  "TITLE_cadbury 3 in 1 hot chocolate": {
+    "price": 35,
+    "ts": 1797648468
   }
 }
