@@ -867,5 +867,21 @@
   "TITLE_entemah french press coffee ": {
     "price": 165.39,
     "ts": 1797651132
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1797655264
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1797655264
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1797655264
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1797655264
   }
 }
