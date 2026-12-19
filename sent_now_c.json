@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "c",
     "cats_done": 16,
@@ -683,5 +684,21 @@
   "TITLE_extra hygiene wet wipes fres": {
     "price": 153.3,
     "ts": 1797664529
+  },
+  "ASIN_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797668528
+  },
+  "PROD_B01BUEK1OE": {
+    "price": 15,
+    "ts": 1797668528
+  },
+  "IMG_418NU1Gl1WL": {
+    "price": 15,
+    "ts": 1797668528
+  },
+  "TITLE_mafa iceberg 1 pc": {
+    "price": 15,
+    "ts": 1797668528
   }
 }
