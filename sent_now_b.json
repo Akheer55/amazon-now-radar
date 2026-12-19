@@ -4,30 +4,14 @@
     "group": "b",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 1980,
+    "items": 1978,
     "sent": 0,
     "max_disc": 59,
     "session_healthy": true,
-    "run_id": "50432975196",
-    "stats_written_at": 1797648705,
+    "run_id": "50434912607",
+    "stats_written_at": 1797649874,
     "stats_source": "bot",
     "area": "ALEXANDRIA"
-  },
-  "ASIN_B0BH53YFC9": {
-    "price": 358.83,
-    "ts": 1797043487
-  },
-  "PROD_B0BH53YFC9": {
-    "price": 358.83,
-    "ts": 1797043487
-  },
-  "IMG_51iCfxxZ1PL": {
-    "price": 358.83,
-    "ts": 1797043487
-  },
-  "TITLE_fine baby diapers size 2 sma": {
-    "price": 358.83,
-    "ts": 1797043487
   },
   "ASIN_B0G1YPVLD8": {
     "price": 44.06,
