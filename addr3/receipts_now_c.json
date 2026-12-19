@@ -1,21 +1,37 @@
 {
- "ts": 1797663039,
+ "ts": 1797664838,
  "receipts": [
   {
-   "ts": 1797662663,
+   "ts": 1797664460,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3143
+   "message_id": 3155
   },
   {
-   "ts": 1797662663,
+   "ts": 1797664461,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 27032
+   "message_id": 27047
+  },
+  {
+   "ts": 1797664529,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Extra Hygiene Wet Wipes Fresh Multipurpose Lavander 240W (80x3Pcs)\n💰 153.3 جنيه بدل 237\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0947518XC",
+   "photo": true,
+   "message_id": 3157
+  },
+  {
+   "ts": 1797664529,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Extra Hygiene Wet Wipes Fresh Multipurpose Lavander 240W (80x3Pcs)\n💰 153.3 جنيه بدل 237\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: الجيزة\n🔗 https://www.amazon.eg/dp/B0947518XC",
+   "photo": true,
+   "message_id": 27051
   }
  ]
 }
