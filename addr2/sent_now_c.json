@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2594,
-    "sent": 5,
+    "items": 2598,
+    "sent": 6,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50425600938",
-    "stats_written_at": 1797644673,
+    "run_id": "50428783042",
+    "stats_written_at": 1797646463,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -558,15 +558,15 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797644279
+    "ts": 1797646082
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797644279
+    "ts": 1797646082
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797644279
+    "ts": 1797646082
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
@@ -574,15 +574,15 @@
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797644280
+    "ts": 1797646084
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797644280
+    "ts": 1797646084
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797644280
+    "ts": 1797646084
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
@@ -763,5 +763,77 @@
   "TITLE_moro peanuts nougat bar coat": {
     "price": 9.99,
     "ts": 1797644470
+  },
+  "ASIN_B08WJPYF9B": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "PROD_B08WJPYF9B": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "IMG_31taqcyy3BL": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "TITLE_معطر جو سبرايز برائحة الرومب": {
+    "price": 42,
+    "ts": 1797645774
+  },
+  "TITLE_ليمون اجروفيت 250 جرام، مصر": {
+    "price": 13.5,
+    "ts": 1797646082
+  },
+  "TITLE_فلفل احمر حار من اجروفيت 250": {
+    "price": 17.75,
+    "ts": 1797646084
+  },
+  "ASIN_B08WJPYF33": {
+    "price": 42,
+    "ts": 1797646158
+  },
+  "PROD_B08WJPYF33": {
+    "price": 42,
+    "ts": 1797646158
+  },
+  "IMG_31dXJpn6HcL": {
+    "price": 42,
+    "ts": 1797646158
+  },
+  "TITLE_معطر جو ماجيك سبرايز برائحة ": {
+    "price": 42,
+    "ts": 1797646158
+  },
+  "ASIN_B0G1HK3PPN": {
+    "price": 59.84,
+    "ts": 1797646260
+  },
+  "PROD_B0G1HK3PPN": {
+    "price": 59.84,
+    "ts": 1797646260
+  },
+  "IMG_41yB-hae49L": {
+    "price": 59.84,
+    "ts": 1797646260
+  },
+  "TITLE_شوكولاتة بنكهة الكريمة المكس": {
+    "price": 59.84,
+    "ts": 1797646260
+  },
+  "ASIN_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797646262
+  },
+  "PROD_B0FSKXJ1FM": {
+    "price": 89.99,
+    "ts": 1797646262
+  },
+  "IMG_41P2YKy1IHL": {
+    "price": 89.99,
+    "ts": 1797646262
+  },
+  "TITLE_قالب شوكولاتة بالبندق ديري م": {
+    "price": 89.99,
+    "ts": 1797646262
   }
 }
