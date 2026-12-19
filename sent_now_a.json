@@ -1,16 +1,17 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
     "cats_total": 17,
-    "items": 2106,
+    "items": 2099,
     "sent": 1,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50465502469",
-    "stats_written_at": 1797669735,
+    "run_id": "50468163770",
+    "stats_written_at": 1797671473,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B0BVBV1RX1": {
     "price": 15.75,
@@ -466,19 +467,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797671302
+    "ts": 1797671268
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797671302
+    "ts": 1797671268
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797671302
+    "ts": 1797671268
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797671302
+    "ts": 1797671268
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -655,5 +656,21 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1797656911
+  },
+  "ASIN_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797669933
+  },
+  "PROD_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797669933
+  },
+  "IMG_41vA-NQhq3L": {
+    "price": 18.8,
+    "ts": 1797669933
+  },
+  "TITLE_norica coriander powder": {
+    "price": 18.8,
+    "ts": 1797669933
   }
 }
