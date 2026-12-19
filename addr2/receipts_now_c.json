@@ -1,37 +1,53 @@
 {
- "ts": 1797664464,
+ "ts": 1797666259,
  "receipts": [
   {
-   "ts": 1797664086,
+   "ts": 1797665872,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 3151
+   "message_id": 3168
   },
   {
-   "ts": 1797664087,
+   "ts": 1797665873,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 68% في أمازون ناو 🔁\n📦 Agrovate Fresh Lemons\n💰 13.5 جنيه بدل 41.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCY234L",
    "photo": true,
-   "message_id": 27043
+   "message_id": 27064
   },
   {
-   "ts": 1797664088,
+   "ts": 1797665874,
    "status": 200,
    "chat": "496",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 3152
+   "message_id": 3169
   },
   {
-   "ts": 1797664088,
+   "ts": 1797665874,
    "status": 200,
    "chat": "027",
    "caption": "🛒 خصم 62% في أمازون ناو 🔁\n📦 Agrovate Red Hot Peppers\n💰 17.75 جنيه بدل 46.75\n🏷 القسم: الخضروات والفاكهة\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0FWCV5Z2G",
    "photo": true,
-   "message_id": 27044
+   "message_id": 27065
+  },
+  {
+   "ts": 1797665950,
+   "status": 200,
+   "chat": "496",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Extra Hygiene Wet Wipes Fresh Multipurpose Lavander 240W (80x3Pcs)\n💰 153.3 جنيه بدل 237\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0947518XC",
+   "photo": true,
+   "message_id": 3171
+  },
+  {
+   "ts": 1797665951,
+   "status": 200,
+   "chat": "027",
+   "caption": "🛒 خصم 35% في أمازون ناو\n📦 Extra Hygiene Wet Wipes Fresh Multipurpose Lavander 240W (80x3Pcs)\n💰 153.3 جنيه بدل 237\n🏷 القسم: مستلزمات المنزل\n📍 المنطقة: القاهرة والجيزة\n🔗 https://www.amazon.eg/dp/B0947518XC",
+   "photo": true,
+   "message_id": 27067
   }
  ]
 }

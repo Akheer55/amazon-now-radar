@@ -4,29 +4,13 @@
     "cats_done": 16,
     "cats_total": 16,
     "items": 2608,
-    "sent": 2,
+    "sent": 3,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50457322803",
-    "stats_written_at": 1797664464,
+    "run_id": "50460071189",
+    "stats_written_at": 1797666259,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
-  },
-  "ASIN_B0947518XC": {
-    "price": 153.3,
-    "ts": 1797059303
-  },
-  "PROD_B0947518XC": {
-    "price": 153.3,
-    "ts": 1797059303
-  },
-  "IMG_41EKqjNoH1L": {
-    "price": 153.3,
-    "ts": 1797059303
-  },
-  "TITLE_extra hygiene wet wipes fres": {
-    "price": 153.3,
-    "ts": 1797059303
   },
   "ASIN_B0HMNTG79D": {
     "price": 13.5,
@@ -558,35 +542,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797664087
+    "ts": 1797665873
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797664087
+    "ts": 1797665873
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797664087
+    "ts": 1797665873
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797664087
+    "ts": 1797665873
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797664088
+    "ts": 1797665874
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797664088
+    "ts": 1797665874
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797664088
+    "ts": 1797665874
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797664088
+    "ts": 1797665874
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -883,5 +867,21 @@
   "TITLE_pepsi fizz soft drink": {
     "price": 26,
     "ts": 1797655264
+  },
+  "ASIN_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "PROD_B0947518XC": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "IMG_41EKqjNoH1L": {
+    "price": 153.3,
+    "ts": 1797665951
+  },
+  "TITLE_extra hygiene wet wipes fres": {
+    "price": 153.3,
+    "ts": 1797665951
   }
 }
