@@ -1,4 +1,5 @@
 {
+  "__LAST_TG_UPDATE_ID__": 464676306,
   "__LAST_STATS__": {
     "group": "a",
     "cats_done": 17,
@@ -7,10 +8,10 @@
     "sent": 2,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50431963921",
-    "stats_written_at": 1797648154,
+    "run_id": "50432975196",
+    "stats_written_at": 1797649000,
     "stats_source": "bot",
-    "area": "CAIRO_OR_GIZA"
+    "area": "ALEXANDRIA"
   },
   "ASIN_B08WJNHK5T": {
     "price": 11.25,
@@ -482,19 +483,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797649718
+    "ts": 1797649735
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797649718
+    "ts": 1797649735
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797649718
+    "ts": 1797649735
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797649718
+    "ts": 1797649735
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -655,5 +656,21 @@
   "TITLE_cadbury selections gifting b": {
     "price": 89.99,
     "ts": 1797647657
+  },
+  "ASIN_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797648622
+  },
+  "PROD_B0FKN6QXLQ": {
+    "price": 18.8,
+    "ts": 1797648622
+  },
+  "IMG_41vA-NQhq3L": {
+    "price": 18.8,
+    "ts": 1797648622
+  },
+  "TITLE_norica coriander powder": {
+    "price": 18.8,
+    "ts": 1797648622
   }
 }
