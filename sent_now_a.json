@@ -483,19 +483,19 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797655727
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797655727
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797655727
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797655106
+    "ts": 1797655727
   },
   "ASIN_B00EOLEXD6": {
     "price": 120.75,
@@ -672,5 +672,21 @@
   "TITLE_norica coriander powder": {
     "price": 18.8,
     "ts": 1797655540
+  },
+  "ASIN_B0D429542W": {
+    "price": 26,
+    "ts": 1797655724
+  },
+  "PROD_B0D429542W": {
+    "price": 26,
+    "ts": 1797655724
+  },
+  "IMG_31PwYjbvKwL": {
+    "price": 26,
+    "ts": 1797655724
+  },
+  "TITLE_pepsi fizz soft drink": {
+    "price": 26,
+    "ts": 1797655724
   }
 }
