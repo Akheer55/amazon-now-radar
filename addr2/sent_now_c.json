@@ -3,12 +3,12 @@
     "group": "c",
     "cats_done": 16,
     "cats_total": 16,
-    "items": 2598,
-    "sent": 6,
+    "items": 2603,
+    "sent": 3,
     "max_disc": 68,
     "session_healthy": true,
-    "run_id": "50428783042",
-    "stats_written_at": 1797646463,
+    "run_id": "50431963921",
+    "stats_written_at": 1797648266,
     "stats_source": "bot",
     "area": "CAIRO_OR_GIZA"
   },
@@ -558,35 +558,35 @@
   },
   "ASIN_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646082
+    "ts": 1797647884
   },
   "PROD_B0FWCY234L": {
     "price": 13.5,
-    "ts": 1797646082
+    "ts": 1797647884
   },
   "IMG_21v4OhS2glL": {
     "price": 13.5,
-    "ts": 1797646082
+    "ts": 1797647884
   },
   "TITLE_agrovate fresh lemons": {
     "price": 13.5,
-    "ts": 1797644279
+    "ts": 1797647884
   },
   "ASIN_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1797647886
   },
   "PROD_B0FWCV5Z2G": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1797647886
   },
   "IMG_21BBecwrWfL": {
     "price": 17.75,
-    "ts": 1797646084
+    "ts": 1797647886
   },
   "TITLE_agrovate red hot peppers": {
     "price": 17.75,
-    "ts": 1797644280
+    "ts": 1797647886
   },
   "ASIN_B08LM9Y1PX": {
     "price": 79.99,
@@ -835,5 +835,21 @@
   "TITLE_قالب شوكولاتة بالبندق ديري م": {
     "price": 89.99,
     "ts": 1797646262
+  },
+  "ASIN_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797648066
+  },
+  "PROD_B0GDMHXQ5P": {
+    "price": 89.99,
+    "ts": 1797648066
+  },
+  "IMG_41Z51iGqL-L": {
+    "price": 89.99,
+    "ts": 1797648066
+  },
+  "TITLE_cadbury selections gifting b": {
+    "price": 89.99,
+    "ts": 1797648066
   }
 }
